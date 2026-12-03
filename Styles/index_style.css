@@ -1,0 +1,17 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+
+html
+{
+    background-color: black;
+}
+
+.name
+{
+    font-style: italic;
+    font-size: 4em;
+    color: rgb(219, 151, 228);
+}
