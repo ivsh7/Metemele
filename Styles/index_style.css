@@ -33,6 +33,14 @@ nav
     font-size: 4em;
     color: rgb(189, 102, 192);
     text-shadow: 4px 4px 20px rgba(189, 102, 192, 0.8);
+    transition: color 0.75s ease-out, transform 0.75s ease-out, margin-bottom 0.75s ease-out;
+}
+
+.name:hover
+{
+    color: antiquewhite;
+    transform: scale(1.5);
+    margin-bottom: 30px;
 }
 
 .nav-link
@@ -45,13 +53,14 @@ nav
     background-color: rgb(187, 111, 189);
     color: rgb(18, 18, 18);
     box-shadow: 0 0 40px rgb(187, 111, 189);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    transition: transform 0.25s ease, box-shadow 0.25s , background-color 0.25s ease-out;
 }
 
 .nav-link:hover
 {
     transform: translate(0, -10px);
-    box-shadow: 4px 4px 40px rgb(187, 111, 189);
+    background-color: rgb(163, 102, 165);
+    box-shadow: 4px 4px 40px rgb(163, 102, 165);
 }
 
 .bodoni
