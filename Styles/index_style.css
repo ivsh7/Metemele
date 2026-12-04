@@ -14,8 +14,9 @@ header
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: 900px;
+    width: fit-content;
     margin: 370px auto;
+    font-size: 1.5em;
 }
 
 .name
@@ -23,6 +24,7 @@ header
     font-style: italic;
     font-size: 4em;
     color: rgb(219, 151, 228);
+    text-shadow: 4px 4px 15px rgba(219, 151, 228, 0.8);
 }
 
 .bodoni
