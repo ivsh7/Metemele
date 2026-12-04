@@ -15,3 +15,10 @@ html
     font-size: 4em;
     color: rgb(219, 151, 228);
 }
+
+.bodoni
+{
+    font-family: "Bodoni Moda", serif;
+    font-weight: 1900;
+    font-style: normal;
+}
