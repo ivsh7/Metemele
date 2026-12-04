@@ -15,16 +15,36 @@ header
     flex-direction: column;
     align-items: center;
     width: fit-content;
-    margin: 370px auto;
+    margin: 400px auto;
     font-size: 1.5em;
+}
+
+nav
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 120%;
 }
 
 .name
 {
     font-style: italic;
     font-size: 4em;
-    color: rgb(219, 151, 228);
-    text-shadow: 4px 4px 15px rgba(219, 151, 228, 0.8);
+    color: rgb(189, 102, 192);
+    text-shadow: 4px 4px 20px rgba(189, 102, 192, 0.8);
+}
+
+.nav-link
+{
+    text-decoration: none;
+    display: block;
+    font-size: 30px;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: rgb(187, 111, 189);
+    color: rgb(18, 18, 18);
+    box-shadow: 0 0 40px rgb(187, 111, 189);
 }
 
 .bodoni
