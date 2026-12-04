@@ -30,13 +30,14 @@ header
 .bodoni
 {
     font-family: "Bodoni Moda", serif;
-    font-weight: 600;
-    font-style: normal;
+    font-weight: bold;
+    font-style: italic;
 }
 
-.bodoni-italic
+.cormorant
 {
-    font-family: "Bodoni Moda", serif;
-    font-weight: 600;
+    font-family: "Cormorant", serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
     font-style: italic;
 }
