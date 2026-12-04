@@ -31,5 +31,12 @@ header
 {
     font-family: "Bodoni Moda", serif;
     font-weight: 600;
+    font-style: normal;
+}
+
+.bodoni-italic
+{
+    font-family: "Bodoni Moda", serif;
+    font-weight: 600;
     font-style: italic;
 }
