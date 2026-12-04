@@ -1,0 +1,12 @@
+@font-face
+{
+    font-family: 'BodoniItalic';
+    src: url(../Fonts/BodoniModa-Italic-VariableFont_opsz,wght.ttf) format('ttf');
+    font-weight: 450;
+    font-style: italic;
+}
+
+.bodoni-italic
+{
+    font-family: 'BodoniItalic';
+}
