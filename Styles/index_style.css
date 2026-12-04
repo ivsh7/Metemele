@@ -45,6 +45,13 @@ nav
     background-color: rgb(187, 111, 189);
     color: rgb(18, 18, 18);
     box-shadow: 0 0 40px rgb(187, 111, 189);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.nav-link:hover
+{
+    transform: translate(0, -10px);
+    box-shadow: 4px 4px 40px rgb(187, 111, 189);
 }
 
 .bodoni
