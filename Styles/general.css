@@ -28,7 +28,7 @@
 
 html
 {
-    background-color: var(bc);
+    background-color: var(--bc);
 }
 
 body
@@ -49,17 +49,17 @@ body
     width: 25px;
     height: 25px;
     transform: scale(1.7);
-    background-color: var(mc);
-    color: var(bc);
-    box-shadow: 0 0 40px var(mc);
+    background-color: var(--mc);
+    color: var(--bc);
+    box-shadow: 0 0 40px var(--mc);
     transition: box-shadow 0.35s ease-out, background-color 0.35s ease-out, transform 0.35s ease-out;
 }
 
 .back-link:hover
 {
     transform: scale(2.05);
-    background-color: var(hc);
-    box-shadow: 0 0px 60px var(hc);
+    background-color: var(--hc);
+    box-shadow: 0 0px 60px var(--hc);
 }
 
 .head-text
@@ -73,10 +73,10 @@ body
 
 .head-text:hover
 {
-    color: var(sc);
+    color: var(--sc);
     transform: scale(1.15);
     margin-block: 15px;
-    text-shadow: 4px 4px 20px var(sc);
+    text-shadow: 4px 4px 20px var(--sc);
 }
 
 .bodoni

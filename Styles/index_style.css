@@ -34,15 +34,15 @@ nav
     font-size: 30px;
     border-radius: 20px;
     padding: 10px;
-    background-color: var(mc);
-    color: var(bc);
-    box-shadow: 0 0 40px var(mc);
+    background-color: var(--mc);
+    color: var(--bc);
+    box-shadow: 0 0 40px var(--mc);
     transition: transform 0.35s ease-out, box-shadow 0.35s ease-out, background-color 0.35s ease-out;
 }
 
 .nav-link:hover
 {
     transform: translate(0, -10px);
-    background-color: var(hc);
-    box-shadow: 0 0px 40px var(hc);
+    background-color: var(--hc);
+    box-shadow: 0 0px 40px var(--hc);
 }
