@@ -1,12 +1,5 @@
-*
-{
-    margin: 0;
-    padding: 0;
-}
-
 html
 {
-    background-color: rgb(18, 18, 18);
     font-size: 1.25em;
 }
 
@@ -96,19 +89,4 @@ hr
 {
     content: "♬";
     color: rgb(18, 18, 18);
-}
-
-.pattaya
-{
-    font-family: "Pattaya", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-}
-
-.cormorant
-{
-    font-family: "Cormorant", serif;
-    font-optical-sizing: auto;
-    font-weight: bold;
-    font-style: italic;
 }

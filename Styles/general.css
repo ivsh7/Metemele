@@ -12,6 +12,17 @@
     }
 }
 
+*
+{
+    margin: 0;
+    padding: 0;
+}
+
+html
+{
+    background-color: rgb(18, 18, 18);
+}
+
 body
 {
     opacity: 0;
@@ -41,4 +52,34 @@ body
     transform: scale(2.05);
     background-color: rgb(163, 102, 165);
     box-shadow: 0 0px 60px rgb(163, 102, 165);
+}
+
+.bodoni
+{
+    font-family: "Bodoni Moda", serif;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.cormorant
+{
+    font-family: "Cormorant", serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.pattaya
+{
+    font-family: "Pattaya", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.cormorant
+{
+    font-family: "Cormorant", serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: italic;
 }

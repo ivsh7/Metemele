@@ -1,12 +1,5 @@
-*
-{
-    margin: 0;
-    padding: 0;
-}
-
 html
 {
-    background-color: rgb(18, 18, 18);
     user-select: none;
 }
 
@@ -68,19 +61,4 @@ nav
     transform: translate(0, -10px);
     background-color: rgb(163, 102, 165);
     box-shadow: 0 0px 40px rgb(163, 102, 165);
-}
-
-.bodoni
-{
-    font-family: "Bodoni Moda", serif;
-    font-weight: bold;
-    font-style: italic;
-}
-
-.cormorant
-{
-    font-family: "Cormorant", serif;
-    font-optical-sizing: auto;
-    font-weight: bold;
-    font-style: italic;
 }
