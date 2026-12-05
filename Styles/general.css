@@ -20,6 +20,19 @@
     --bc: rgb(18, 18, 18);
 }
 
+::-webkit-scrollbar
+{
+    width: 12px;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+::-webkit-scrollbar-thumb
+{
+    background-color: var(--mc);
+    box-shadow: 0 0 10px var(--mc);
+    border-radius: 12px;
+}
+
 *
 {
     margin: 0;

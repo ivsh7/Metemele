@@ -23,11 +23,11 @@ main
 .main-block
 {
     display: block;
-    padding: 20px;
+    padding: 40px;
     margin: 20px 10px;
     background-color: var(--mc);
     box-shadow: 0 0 40px var(--mc);
-    font-size: 1.25em;
+    font-size: 1.5em;
     transition: transform 0.75s ease-out, margin-block 0.75s ease-out, box-shadow 0.75s ease-out;
 }
 
