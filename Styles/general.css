@@ -12,6 +12,14 @@
     }
 }
 
+:root
+{
+    --mc: rgb(170, 114, 168);
+    --sc: antiquewhite;
+    --hc: rgb(141, 80, 138);
+    --bc: rgb(18, 18, 18);
+}
+
 *
 {
     margin: 0;
@@ -20,7 +28,7 @@
 
 html
 {
-    background-color: rgb(18, 18, 18);
+    background-color: var(bc);
 }
 
 body
@@ -41,17 +49,17 @@ body
     width: 25px;
     height: 25px;
     transform: scale(1.7);
-    background-color: rgb(187, 111, 189);
-    color: rgb(18, 18, 18);
-    box-shadow: 0 0 40px rgb(187, 111, 189);
+    background-color: var(mc);
+    color: var(bc);
+    box-shadow: 0 0 40px var(mc);
     transition: box-shadow 0.35s ease-out, background-color 0.35s ease-out, transform 0.35s ease-out;
 }
 
 .back-link:hover
 {
     transform: scale(2.05);
-    background-color: rgb(163, 102, 165);
-    box-shadow: 0 0px 60px rgb(163, 102, 165);
+    background-color: var(hc);
+    box-shadow: 0 0px 60px var(hc);
 }
 
 .head-text
@@ -65,10 +73,10 @@ body
 
 .head-text:hover
 {
-    color: antiquewhite;
+    color: var(sc);
     transform: scale(1.15);
     margin-block: 15px;
-    text-shadow: 4px 4px 20px antiquewhite;
+    text-shadow: 4px 4px 20px var(sc);
 }
 
 .bodoni
