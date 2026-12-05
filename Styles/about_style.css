@@ -10,6 +10,12 @@ html
     font-size: 1.25em;
 }
 
+body
+{
+    opacity: 0;
+    animation: FadeIn 1s ease-out 0.5s forwards;
+}
+
 .back-link
 {
     position: fixed;

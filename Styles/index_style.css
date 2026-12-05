@@ -10,6 +10,12 @@ html
     user-select: none;
 }
 
+body
+{
+    opacity: 0;
+    animation: FadeIn 0.65s ease-out 0.15s forwards;
+}
+
 header
 {
     display: flex;
