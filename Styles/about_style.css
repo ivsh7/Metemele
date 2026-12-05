@@ -7,6 +7,32 @@
 html
 {
     background-color: rgb(18, 18, 18);
+    font-size: 1.25em;
+}
+
+.back-link
+{
+    position: fixed;
+    text-decoration: none;
+    display: block;
+    font-size: 30px;
+    border-radius: 20px;
+    padding: 10px 14px 17px 14px;
+    margin: 34px 0 0 45px;
+    width: 25px;
+    height: 25px;
+    transform: scale(1.7);
+    background-color: rgb(187, 111, 189);
+    color: rgb(18, 18, 18);
+    box-shadow: 0 0 40px rgb(187, 111, 189);
+    transition: box-shadow 0.35s ease-out, background-color 0.35s ease-out, transform 0.35s ease-out;
+}
+
+.back-link:hover
+{
+    transform: scale(2.05);
+    background-color: rgb(163, 102, 165);
+    box-shadow: 0 0px 60px rgb(163, 102, 165);
 }
 
 main
@@ -15,7 +41,7 @@ main
     flex-direction: column;
     align-items: center;
     margin: 10px auto;
-    width: 900px;
+    width: 1300px;
 }
 
 h1
@@ -23,21 +49,78 @@ h1
     font-size: 4em;
     color: rgb(189, 102, 192);
     text-shadow: 4px 4px 20px rgb(189, 102, 192);
-    transition: color 0.75s ease-out, transform 0.75s ease-out, margin-bottom 0.75s ease-out, text-shadow 0.75s ease-out;
+    transition: color 0.75s ease-out, transform 0.75s ease-out, margin-block 0.75s ease-out, text-shadow 0.75s ease-out;
+    user-select: none;
 }
 
 h1:hover
 {
     color: antiquewhite;
-    transform: scale(1.75);
-    margin-bottom: 30px;
+    transform: scale(1.15);
+    margin-block: 15px;
     text-shadow: 4px 4px 20px rgb(250, 235, 215);
 }
 
 .main-text
 {
+    display: flex;
+    flex-direction: column;
+    color: rgb(18, 18, 18);
+}
+
+
+.main-block
+{
     display: block;
-    background-color: purple;
+    padding: 20px;
+    margin: 20px 10px;
+    background-color: rgb(184, 69, 182);
+    box-shadow: 0 0 40px rgb(184, 69, 182);
+    font-size: 1.25em;
+    transition: transform 0.75s ease-out, margin-block 0.75s ease-out, box-shadow 0.75s ease-out;
+}
+
+.main-block:hover
+{
+    margin-block: 30px;
+    transform: scale(1.15);
+    box-shadow: 0 0 80px rgb(184, 69, 182)
+}
+
+.mbf
+{
+    border-radius: 20px 20px 0 0;
+}
+
+.mbl
+{
+    border-radius: 0 0 20px 20px;
+}
+
+hr
+{
+    margin-inline: -90px;
+    margin-block: 0.45em;
+    border: none;
+    height: 3.5px;
+    background-color: rgb(18, 18, 18);
+}
+
+.features
+{
+    list-style: none;
+}
+
+.even::before
+{
+    content: "♫ ";
+    color: rgb(18, 18, 18);
+}
+
+.odd::before
+{
+    content: "♬";
+    color: rgb(18, 18, 18);
 }
 
 .pattaya
