@@ -39,7 +39,7 @@ nav
 .name:hover
 {
     color: antiquewhite;
-    transform: scale(1.5);
+    transform: scale(1.75);
     margin-bottom: 30px;
 }
 
@@ -53,14 +53,14 @@ nav
     background-color: rgb(187, 111, 189);
     color: rgb(18, 18, 18);
     box-shadow: 0 0 40px rgb(187, 111, 189);
-    transition: transform 0.25s ease, box-shadow 0.25s , background-color 0.25s ease-out;
+    transition: transform 0.35s ease-out, box-shadow 0.35s ease-out, background-color 0.35s ease-out;
 }
 
 .nav-link:hover
 {
     transform: translate(0, -10px);
     background-color: rgb(163, 102, 165);
-    box-shadow: 4px 4px 40px rgb(163, 102, 165);
+    box-shadow: 0 0px 40px rgb(163, 102, 165);
 }
 
 .bodoni
