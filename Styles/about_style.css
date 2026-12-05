@@ -10,37 +10,6 @@ html
     font-size: 1.25em;
 }
 
-body
-{
-    opacity: 0;
-    animation: FadeIn 1s ease-out 0.15s forwards;
-}
-
-.back-link
-{
-    position: fixed;
-    text-decoration: none;
-    display: block;
-    font-size: 30px;
-    border-radius: 20px;
-    padding: 10px 14px 17px 14px;
-    margin: 34px 0 0 45px;
-    width: 25px;
-    height: 25px;
-    transform: scale(1.7);
-    background-color: rgb(187, 111, 189);
-    color: rgb(18, 18, 18);
-    box-shadow: 0 0 40px rgb(187, 111, 189);
-    transition: box-shadow 0.35s ease-out, background-color 0.35s ease-out, transform 0.35s ease-out;
-}
-
-.back-link:hover
-{
-    transform: scale(2.05);
-    background-color: rgb(163, 102, 165);
-    box-shadow: 0 0px 60px rgb(163, 102, 165);
-}
-
 main
 {
     display: flex;
