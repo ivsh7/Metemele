@@ -30,11 +30,10 @@ nav
 
 .name
 {
-    font-style: italic;
     font-size: 5em;
     color: rgb(189, 102, 192);
     text-shadow: 4px 4px 20px rgba(189, 102, 192, 0.8);
-    transition: color 0.75s ease-out, transform 0.75s ease-out, margin-bottom 0.75s ease-out;
+    transition: color 0.75s ease-out, transform 0.75s ease-out, margin-bottom 0.75s ease-out, text-shadow 0.75s ease-out;
 }
 
 .name:hover
@@ -42,6 +41,7 @@ nav
     color: antiquewhite;
     transform: scale(1.75);
     margin-bottom: 30px;
+    text-shadow: 4px 4px 20px rgb(250, 235, 215);
 }
 
 .nav-link
