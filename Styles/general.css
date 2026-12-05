@@ -54,6 +54,23 @@ body
     box-shadow: 0 0px 60px rgb(163, 102, 165);
 }
 
+.head-text
+{
+    font-size: 4em;
+    color: rgb(189, 102, 192);
+    text-shadow: 4px 4px 20px rgb(189, 102, 192);
+    transition: color 0.75s ease-out, transform 0.75s ease-out, margin-block 0.75s ease-out, text-shadow 0.75s ease-out;
+    user-select: none;
+}
+
+.head-text:hover
+{
+    color: antiquewhite;
+    transform: scale(1.15);
+    margin-block: 15px;
+    text-shadow: 4px 4px 20px antiquewhite;
+}
+
 .bodoni
 {
     font-family: "Bodoni Moda", serif;
