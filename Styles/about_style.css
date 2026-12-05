@@ -28,14 +28,15 @@ main
     background-color: var(--mc);
     box-shadow: 0 0 40px var(--mc);
     font-size: 1.5em;
-    transition: transform 0.75s ease-out, margin-block 0.75s ease-out, box-shadow 0.75s ease-out;
+    transition: transform 0.75s ease-out, margin-block 0.75s ease-out, box-shadow 0.75s ease-out, background-color 0.75s ease-out;
 }
 
 .main-block:hover
 {
+    background-color: var(--hc);
     margin-block: 30px;
     transform: scale(1.15);
-    box-shadow: 0 0 80px var(--mc);
+    box-shadow: 0 0 80px var(--hc);
 }
 
 .mbf
