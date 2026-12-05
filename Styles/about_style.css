@@ -13,7 +13,7 @@ html
 body
 {
     opacity: 0;
-    animation: FadeIn 1s ease-out 0.5s forwards;
+    animation: FadeIn 1s ease-out 0.15s forwards;
 }
 
 .back-link
