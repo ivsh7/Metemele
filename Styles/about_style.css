@@ -65,12 +65,20 @@ hr
 
 .even::before
 {
+    font-family: "Cormorant", serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: italic;
     content: "♫ ";
     color: var(--bc);
 }
 
 .odd::before
 {
+    font-family: "Cormorant", serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: italic;
     content: "♬";
     color: var(--bc);
 }
