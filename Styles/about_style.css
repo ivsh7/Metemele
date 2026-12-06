@@ -49,15 +49,6 @@ main
     border-radius: 0 0 20px 20px;
 }
 
-hr
-{
-    margin-inline: -90px;
-    margin-block: 0.45em;
-    border: none;
-    height: 3.5px;
-    background-color: var(--bc);
-}
-
 .features
 {
     list-style: none;
