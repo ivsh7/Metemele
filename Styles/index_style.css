@@ -18,11 +18,3 @@ header
     margin: 400px auto;
     font-size: 1.5em;
 }
-
-nav
-{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    width: 120%;
-}

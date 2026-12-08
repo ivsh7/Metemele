@@ -51,6 +51,14 @@ body
     animation: FadeIn 1s ease-out 0.15s forwards;
 }
 
+nav
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 120%;
+}
+
 .back-link
 {
     position: fixed;
