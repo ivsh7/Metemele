@@ -3,12 +3,10 @@
     from
     {
         opacity: 0;
-        transform: translateY(20px);
     }
     to
     {
         opacity: 1;
-        transform: translateY(0);
     }
 }
 
@@ -43,6 +41,7 @@ html
 {
     background-color: var(--bc);
     scrollbar-gutter: stable;
+    scroll-behavior: smooth;
 }
 
 body
@@ -51,15 +50,26 @@ body
     animation: FadeIn 1s ease-out 0.15s forwards;
 }
 
+nav
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 120%;
+}
+
 .back-link
 {
     position: fixed;
+    top: 24px;
+    left: 24px;
+    z-index: 1000;
     text-decoration: none;
     display: block;
     font-size: 30px;
     border-radius: 20px;
     padding: 10px 14px 17px 14px;
-    margin: 20px 0 0 30px;
+    margin: 10px;
     width: 25px;
     height: 25px;
     transform: scale(1.7);
@@ -93,6 +103,68 @@ body
     text-shadow: 4px 4px 20px var(--sc);
 }
 
+.main-text
+{
+    display: flex;
+    flex-direction: column;
+    color: var(--bc);
+}
+
+
+.main-block
+{
+    display: block;
+    padding: 40px;
+    margin: 20px 10px;
+    background-color: var(--mc);
+    box-shadow: 0 0 40px var(--mc);
+    font-size: 1.5em;
+    transition: transform 0.75s ease-out, margin-block 0.75s ease-out, box-shadow 0.75s ease-out, background-color 0.75s ease-out;
+}
+
+.main-block:hover
+{
+    background-color: var(--hc);
+    margin-block: 30px;
+    transform: scale(1.15);
+    box-shadow: 0 0 80px var(--hc);
+}
+
+.mbf
+{
+    border-radius: 20px 20px 0 0;
+}
+
+.mbs
+{
+    border-radius: 20px;
+}
+
+.mbl
+{
+    border-radius: 0 0 20px 20px;
+}
+
+.nav-link
+{
+    text-decoration: none;
+    display: block;
+    font-size: 30px;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: var(--mc);
+    color: var(--bc);
+    box-shadow: 0 0 40px var(--mc);
+    transition: transform 0.35s ease-out, box-shadow 0.35s ease-out, background-color 0.35s ease-out;
+}
+
+.nav-link:hover
+{
+    transform: translate(0, -10px);
+    background-color: var(--hc);
+    box-shadow: 0 0px 40px var(--hc);
+}
+
 .bodoni
 {
     font-family: "Bodoni Moda", serif;
@@ -113,12 +185,4 @@ body
     font-family: "Pattaya", sans-serif;
     font-weight: 400;
     font-style: normal;
-}
-
-.cormorant
-{
-    font-family: "Cormorant", serif;
-    font-optical-sizing: auto;
-    font-weight: bold;
-    font-style: italic;
 }

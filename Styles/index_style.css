@@ -18,31 +18,3 @@ header
     margin: 400px auto;
     font-size: 1.5em;
 }
-
-nav
-{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    width: 120%;
-}
-
-.nav-link
-{
-    text-decoration: none;
-    display: block;
-    font-size: 30px;
-    border-radius: 20px;
-    padding: 10px;
-    background-color: var(--mc);
-    color: var(--bc);
-    box-shadow: 0 0 40px var(--mc);
-    transition: transform 0.35s ease-out, box-shadow 0.35s ease-out, background-color 0.35s ease-out;
-}
-
-.nav-link:hover
-{
-    transform: translate(0, -10px);
-    background-color: var(--hc);
-    box-shadow: 0 0px 40px var(--hc);
-}
