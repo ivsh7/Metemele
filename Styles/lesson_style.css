@@ -3,6 +3,7 @@ header
     width: 1300px;
     display: flex;
     flex-direction: column;
+    justify-content: center;
     align-items: center;
     margin: 10px auto;
 }
@@ -15,4 +16,46 @@ header
     align-items: center;
     margin: 5px auto;
     font-size: 115%;
+}
+
+.main-text
+{
+    align-items: center;
+}
+
+figure
+{
+    width: 800px;
+    border: solid 5px var(--mc);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 0.8em;
+    margin: 20px 10px;
+    align-items: center;
+    background-color: var(--mc);
+    box-shadow: 0 0 40px var(--mc);
+    font-size: 1.5em;
+    transition: transform 0.75s ease-out, margin-block 0.75s ease-out, box-shadow 0.75s ease-out, background-color 0.75s ease-out, border 0.75s ease-out;
+}
+
+figure:hover
+{
+    background-color: var(--hc);
+    margin-block: 30px;
+    transform: scale(1.15);
+    box-shadow: 0 0 80px var(--hc);
+    border: solid 5px var(--hc);
+}
+
+figure img
+{
+    width: 800px;
+    border-radius: 20px;
+}
+
+figcaption
+{
+    color: var(--bc);
 }
