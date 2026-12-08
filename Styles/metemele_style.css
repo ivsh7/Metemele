@@ -50,12 +50,18 @@ main
     box-shadow: 0 0 40px var(--mc);
 }
 
+.les-img
+{
+    border: solid 7px var(--bc);
+    border-radius: 35px;
+}
+
 .les-card
 {
     display: flex;
     flex-direction: column;
     width: 600px;
-    height: 600px;
+    height: 465px;
     padding: 10px;
     margin: 5px;
     background-color: var(--hc);
