@@ -125,7 +125,7 @@ nav
 .main-block:hover
 {
     background-color: var(--hc);
-    margin-block: 30px;
+    margin-block: 50px;
     transform: scale(1.15);
     box-shadow: 0 0 80px var(--hc);
 }

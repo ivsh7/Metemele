@@ -1,5 +1,6 @@
 header
 {
+    font-size: 1.5em;
     width: 1300px;
     display: flex;
     flex-direction: column;
@@ -21,6 +22,7 @@ header
 .main-text
 {
     align-items: center;
+    font-size: 1.5em;
 }
 
 figure
@@ -43,7 +45,7 @@ figure
 figure:hover
 {
     background-color: var(--hc);
-    margin-block: 30px;
+    margin-block: 50px;
     transform: scale(1.15);
     box-shadow: 0 0 80px var(--hc);
     border: solid 5px var(--hc);
