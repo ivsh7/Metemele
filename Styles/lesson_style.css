@@ -1,0 +1,14 @@
+header
+{
+    text-align: center;
+}
+
+.main-les-block
+{
+    display: flex;
+    flex-direction: column;
+    width: 1300px;
+    align-items: center;
+    margin: 5px auto;
+    font-size: 115%;
+}

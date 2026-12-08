@@ -3,12 +3,10 @@
     from
     {
         opacity: 0;
-        transform: translateY(20px);
     }
     to
     {
         opacity: 1;
-        transform: translateY(0);
     }
 }
 
@@ -63,12 +61,15 @@ nav
 .back-link
 {
     position: fixed;
+    top: 24px;
+    left: 24px;
+    z-index: 1000;
     text-decoration: none;
     display: block;
     font-size: 30px;
     border-radius: 20px;
     padding: 10px 14px 17px 14px;
-    margin: 20px 0 0 30px;
+    margin: 10px;
     width: 25px;
     height: 25px;
     transform: scale(1.7);
@@ -132,6 +133,11 @@ nav
 .mbf
 {
     border-radius: 20px 20px 0 0;
+}
+
+.mbs
+{
+    border-radius: 20px;
 }
 
 .mbl
