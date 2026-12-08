@@ -43,6 +43,7 @@ main
 {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
+    padding: 16px;
     gap: 16px;
     margin: 10px;
     background-color: var(--mc);
