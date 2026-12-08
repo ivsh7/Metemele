@@ -43,6 +43,7 @@ html
 {
     background-color: var(--bc);
     scrollbar-gutter: stable;
+    scroll-behavior: smooth;
 }
 
 body
