@@ -42,6 +42,7 @@ main
 .les-wrap
 {
     display: grid;
+    width: 91.5%;
     grid-template-columns: repeat(3, 1fr);
     padding: 16px;
     gap: 16px;
@@ -61,7 +62,6 @@ main
 {
     display: flex;
     flex-direction: column;
-    width: 600px;
     height: fit-content;
     padding: 10px;
     margin: 5px;
