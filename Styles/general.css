@@ -86,6 +86,34 @@ nav
     box-shadow: 0 0px 60px var(--hc);
 }
 
+.up-link
+{
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 1000;
+    text-decoration: none;
+    display: block;
+    font-size: 30px;
+    border-radius: 20px;
+    padding: 10px 14px 17px 14px;
+    margin: 10px;
+    width: 25px;
+    height: 25px;
+    transform: scale(1.7);
+    background-color: var(--mc);
+    color: var(--bc);
+    box-shadow: 0 0 40px var(--mc);
+    transition: box-shadow 0.35s ease-out, background-color 0.35s ease-out, transform 0.35s ease-out;
+}
+
+.up-link:hover
+{
+    transform: scale(2.05);
+    background-color: var(--hc);
+    box-shadow: 0 0px 60px var(--hc);
+}
+
 .head-text
 {
     font-size: 6em;
