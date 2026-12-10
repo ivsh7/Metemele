@@ -1,24 +1,59 @@
 const API = "https://metemele-ai.ivanshmyga7.workers.dev/api/chat";
 
-async function askAI(question, history = []) {
-  if (question.trim() === '')
-  {
-    return;
-  }
+const output = document.querySelector(".ai-reply");
+const input = document.getElementById("question");
+const button = document.querySelector(".chat-bot button");
 
-  const res = await fetch(API, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      lessonTitle: document.querySelector("h1").textContent.trim(),
-      lessonText: document.querySelector(".main-text").innerText,
-      messages: [...history, { role: "user", content: question }],
-    }),
-  });
-  const data = await res.json();
-  if (!data.ok) throw new Error(data.error.message);
-  return data.reply;
+let history = [];
+let busy = false;
+
+async function askAI(question) {
+  if (busy || question.trim() === "") return;
+
+  busy = true;
+  button.disabled = true;
+  output.innerText = "Думаю...";
+  history.push({ role: "user", content: question });
+
+  try {
+    const res = await fetch(API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        lessonTitle: document.querySelector("header h1").textContent.trim(),
+        lessonText: document.querySelector(".main-text").innerText,
+        messages: history,
+      }),
+    });
+    const data = await res.json();
+    if (!data.ok) throw new Error(errorText(data.error));
+
+    history.push({ role: "assistant", content: data.reply });
+    output.innerText = data.reply;
+    input.value = "";
+  } catch (e) {
+    history.pop();
+    output.innerText = e.message;
+  } finally {
+    busy = false;
+    button.disabled = false;
+  }
 }
 
-const output = document.getElementsByClassName("ai-reply");
-const input = document.getElementById("question");
+function errorText(error) {
+  let text = error.message;
+  if (error.retryAfter) {
+    const minutes = Math.ceil(error.retryAfter / 60);
+    text += " Подождите примерно " + minutes + " мин.";
+  }
+  return text;
+}
+
+button.addEventListener("click", () => askAI(input.value));
+
+input.addEventListener("keydown", (e) => {
+  if (e.key === "Enter" && !e.shiftKey) {
+    e.preventDefault();
+    askAI(input.value);
+  }
+});
