@@ -8,6 +8,11 @@ header
     margin: 10px auto;
 }
 
+nav
+{
+    width: 140%;
+}
+
 .main-les-block
 {
     display: flex;
