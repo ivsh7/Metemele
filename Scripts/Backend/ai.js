@@ -4,6 +4,10 @@
 export const DEFAULT_BASE_URL = "https://api.orcarouter.ai/v1";
 export const DEFAULT_MODEL = "orcarouter/free";
 
+// Cloudflare Workers AI: бесплатная привязка env.AI, ключ не нужен.
+// Ответ на 700 токенов у этой модели стоит около 20 Neurons из 10 000 в день.
+export const DEFAULT_WORKERS_AI_MODEL = "@cf/openai/gpt-oss-20b";
+
 // Лимиты на входе: бесплатная модель у провайдера маленькая,
 // поэтому текст урока и сообщения обрезаем.
 export const MAX_LESSON_CHARS = 8000;
@@ -153,6 +157,100 @@ export async function askAI({ lesson, messages, apiKey, baseUrl, model, timeoutM
   }
 
   return { reply, model: data?.model || model || DEFAULT_MODEL };
+}
+
+/**
+ * Запрос к Cloudflare Workers AI через привязку env.AI.
+ * Возвращает {reply, model}. Ключ и аккаунт провайдера не нужны.
+ */
+export async function askWorkersAI({ ai, lesson, messages, model }) {
+  if (!ai || typeof ai.run !== "function") {
+    const error = new Error("На сервере не подключён Workers AI (привязка AI).");
+    error.status = 500;
+    error.code = "no_binding";
+    throw error;
+  }
+
+  const chosen = model || DEFAULT_WORKERS_AI_MODEL;
+
+  let data;
+  try {
+    data = await ai.run(chosen, {
+      messages: [{ role: "system", content: buildSystemPrompt(lesson) }, ...messages],
+      max_tokens: MAX_OUTPUT_TOKENS,
+      temperature: 0.4,
+    });
+  } catch (cause) {
+    const text = String(cause?.message || cause);
+    const error = new Error("ИИ сейчас недоступен. Попробуйте ещё раз.");
+    error.status = 502;
+    error.code = "workers_ai_error";
+
+    if (/3036|quota|allocation|exceeded/i.test(text)) {
+      const now = Date.now();
+      const next = new Date(now);
+      next.setUTCHours(24, 0, 0, 0);
+      error.status = 429;
+      error.code = "day_quota";
+      error.message = "Бесплатный запас ИИ на сегодня закончился. Попробуйте завтра.";
+      error.retryAfter = Math.ceil((next.getTime() - now) / 1000);
+    } else if (/3040|capacity|overload|busy/i.test(text)) {
+      error.status = 503;
+      error.code = "no_capacity";
+      error.message = "ИИ сейчас перегружен. Попробуйте через минуту.";
+      error.retryAfter = 60;
+    }
+
+    throw error;
+  }
+
+  const reply = (
+    typeof data === "string" ? data : data?.response ?? data?.choices?.[0]?.message?.content ?? ""
+  ).trim();
+
+  if (!reply) {
+    const error = new Error("ИИ вернул пустой ответ. Попробуйте ещё раз.");
+    error.status = 502;
+    error.code = "empty_reply";
+    throw error;
+  }
+
+  return { reply, model: chosen };
+}
+
+/**
+ * Основной провайдер — Workers AI, запасной — OrcaRouter (если задан ключ).
+ * Возвращает {reply, model} и поле provider: "workers-ai" или "orcarouter".
+ */
+export async function askForReply({ ai, aiModel, lesson, messages, apiKey, baseUrl, model }) {
+  const failures = [];
+
+  if (ai) {
+    try {
+      const answer = await askWorkersAI({ ai, lesson, messages, model: aiModel });
+      return { ...answer, provider: "workers-ai" };
+    } catch (error) {
+      failures.push(error);
+    }
+  }
+
+  if (apiKey) {
+    try {
+      const answer = await askAI({ lesson, messages, apiKey, baseUrl, model });
+      return { ...answer, provider: "orcarouter" };
+    } catch (error) {
+      failures.push(error);
+    }
+  }
+
+  const error = failures.find((item) => item.status === 429) || failures[0];
+  if (!error) {
+    const missing = new Error("На сервере не настроен ни один провайдер ИИ.");
+    missing.status = 500;
+    missing.code = "no_provider";
+    throw missing;
+  }
+  throw error;
 }
 
 /**

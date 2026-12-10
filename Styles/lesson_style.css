@@ -94,6 +94,9 @@ figcaption
     background-color: var(--hc);
     color: var(--bc);
     box-shadow: 0 0 20px var(--hc);
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 1.5em;
 }
 
 .chat-bot button
