@@ -29,3 +29,45 @@
 12. Опубликовать на GitHub
 13. Получить домен (возможно стандартный GitHub-овский, а может и свой)
 14. Защищать проект
+## ИИ-помощник (публичный API)
+
+Публичный адрес: `https://metemele-ai.ivanshmyga7.workers.dev`
+
+Запрос (любая страница платформы может звать его так):
+
+```js
+const res = await fetch("https://metemele-ai.ivanshmyga7.workers.dev/api/chat", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({
+    lessonTitle: "Что такое ноты?",   // не обязательно
+    lessonText: "Ноты — знаки для записи звуков...", // текст урока, до 8000 символов
+    message: "Что такое штиль?",      // вопрос ученика
+  }),
+});
+const data = await res.json(); // { ok: true, reply: "..." } или { ok: false, error: { message } }
+```
+
+Для продолжения разговора присылайте `messages: [{role: "user", content: "..."}, {role: "assistant", content: "..."}, {role: "user", content: "..."}]` вместо `message`.
+
+Файлы в `Scripts/Backend`:
+- `ai.js` — правила ответа ИИ, проверка запроса, вызов провайдера (OrcaRouter), лимиты.
+- `worker.js` — публичный API на Cloudflare Workers (это и задеплоено).
+- `server.js` — тот же API локально, на Node.js без зависимостей.
+- `wrangler.jsonc` — настройки деплоя.
+
+Локальный запуск и деплой:
+
+```bash
+cd Scripts/Backend
+cp .env.example .env    # впишите свой ORCAROUTER_API_KEY
+npm install
+npm start               # http://127.0.0.1:8787
+npm run deploy          # публикация на Cloudflare
+```
+
+Ключ ИИ хранится только в `.env` (он в `.gitignore`) и в секретах Cloudflare. В коде ключа нет, в git он не попадает.
+
+Лимиты: бесплатная модель OrcaRouter даёт около 50 запросов в сутки на аккаунт. API сам ограничивает 6 запросов в минуту с одного адреса и 40 в сутки всего, чтобы запас не кончился. Если модель перегружена, API отвечает кодом 429 и полем `retryAfter`.
+
+Ваш аккаунт Cloudflare: `ivanshmyga7`. Чтобы API разрешал запросы только с сайта, замените `ALLOWED_ORIGINS` в `wrangler.jsonc` на адрес сайта (например `"https://iamfrombelarus.github.io"`) и снова запустите `npm run deploy`.
