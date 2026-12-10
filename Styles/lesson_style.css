@@ -84,4 +84,45 @@ figcaption
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding: 20px;
+    gap: 10px;
+}
+
+.ai-reply
+{
+    display: block;
+    background-color: var(--hc);
+    color: var(--bc);
+    box-shadow: 0 0 20px var(--hc);
+}
+
+.chat-bot button
+{
+    border-radius: 20px;
+    padding: 10px;
+    border: none;
+    background-color: var(--hc);
+    font-size: 2em;
+    box-shadow: 0 0 20px var(--hc);
+}
+
+.chat-bot textarea
+{
+    border: none;
+    border-radius: 10px;
+    padding: 5px;
+    background-color: var(--hc);
+    color: var(--bc);
+    box-shadow: 0 0 20px var(--hc);
+    font-size: 2em;
+}
+
+.chat-bot textarea::placeholder
+{
+    color: black;
+}
+
+.chat-bot .main-block:hover
+{
+    background-color: var(--mc);
 }
