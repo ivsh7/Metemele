@@ -1,0 +1,33 @@
+"filename", "language", "Markdown", "HTML", "(Read Error)", "JavaScript", "PostCSS", "XML", "JSON with Comments", "JSON", "comment", "blank", "total"
+"/home/votetotvot/Metemele/Images/back.svg", "XML", 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1
+"/home/votetotvot/Metemele/Images/up.svg", "XML", 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1
+"/home/votetotvot/Metemele/Pages/MeleLessons/epochsles1.html", "HTML", 0, 111, 0, 0, 0, 0, 0, 0, 0, 1, 112
+"/home/votetotvot/Metemele/Pages/MeleLessons/epochsles2.html", "HTML", 0, 108, 0, 0, 0, 0, 0, 0, 0, 1, 109
+"/home/votetotvot/Metemele/Pages/MeleLessons/epochsles3.html", "HTML", 0, 98, 0, 0, 0, 0, 0, 0, 0, 1, 99
+"/home/votetotvot/Metemele/Pages/MeteLessons/notesles1.html", "HTML", 0, 84, 0, 0, 0, 0, 0, 0, 0, 1, 85
+"/home/votetotvot/Metemele/Pages/MeteLessons/notesles2.html", "HTML", 0, 72, 0, 0, 0, 0, 0, 0, 0, 0, 72
+"/home/votetotvot/Metemele/Pages/MeteLessons/notesles3.html", "HTML", 0, 71, 0, 0, 0, 0, 0, 0, 0, 0, 71
+"/home/votetotvot/Metemele/Pages/about.html", "HTML", 0, 46, 0, 0, 0, 0, 0, 0, 0, 0, 46
+"/home/votetotvot/Metemele/Pages/mele.html", "HTML", 0, 149, 0, 0, 0, 0, 0, 0, 0, 1, 150
+"/home/votetotvot/Metemele/Pages/mete.html", "HTML", 0, 183, 0, 0, 0, 0, 0, 0, 0, 0, 183
+"/home/votetotvot/Metemele/Pages/statistics.html", "HTML", 0, 19, 0, 0, 0, 0, 0, 0, 0, 0, 19
+"/home/votetotvot/Metemele/Pages/tasks_and_tests.html", "HTML", 0, 18, 0, 0, 0, 0, 0, 0, 0, 0, 18
+"/home/votetotvot/Metemele/README.md", "Markdown", 28, 0, 0, 0, 0, 0, 0, 0, 0, 3, 31
+"/home/votetotvot/Metemele/Scripts/Backend/ai.js", "JavaScript", 0, 0, 0, 270, 0, 0, 0, 0, 25, 50, 345
+"/home/votetotvot/Metemele/Scripts/Backend/package-lock.json", "JSON", 0, 0, 0, 0, 0, 0, 0, 2152, 0, 1, 2153
+"/home/votetotvot/Metemele/Scripts/Backend/package.json", "JSON", 0, 0, 0, 0, 0, 0, 0, 19, 0, 1, 20
+"/home/votetotvot/Metemele/Scripts/Backend/server.js", "JavaScript", 0, 0, 0, 85, 0, 0, 0, 0, 3, 13, 101
+"/home/votetotvot/Metemele/Scripts/Backend/worker.js", "JavaScript", 0, 0, 0, 71, 0, 0, 0, 0, 3, 12, 86
+"/home/votetotvot/Metemele/Scripts/Backend/wrangler.jsonc", "JSON with Comments", 0, 0, 0, 0, 0, 0, 14, 0, 4, 1, 19
+"/home/votetotvot/Metemele/Scripts/LessonsScripts/lessonChat.js", "(Read Error)", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+"/home/votetotvot/Metemele/Scripts/lesson.js", "JavaScript", 0, 0, 0, 50, 0, 0, 0, 0, 0, 10, 60
+"/home/votetotvot/Metemele/Scripts/statistics.js", "JavaScript", 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1
+"/home/votetotvot/Metemele/Styles/about_style.css", "PostCSS", 0, 0, 0, 0, 34, 0, 0, 0, 0, 4, 38
+"/home/votetotvot/Metemele/Styles/general.css", "PostCSS", 0, 0, 0, 0, 192, 0, 0, 0, 0, 25, 217
+"/home/votetotvot/Metemele/Styles/index_style.css", "PostCSS", 0, 0, 0, 0, 17, 0, 0, 0, 0, 2, 19
+"/home/votetotvot/Metemele/Styles/lesson_style.css", "PostCSS", 0, 0, 0, 0, 128, 0, 0, 0, 0, 17, 145
+"/home/votetotvot/Metemele/Styles/metemele_style.css", "PostCSS", 0, 0, 0, 0, 80, 0, 0, 0, 0, 10, 90
+"/home/votetotvot/Metemele/Styles/statistics_style.css", "PostCSS", 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 8
+"/home/votetotvot/Metemele/Styles/tasks_and_tests_style.css", "PostCSS", 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 8
+"/home/votetotvot/Metemele/index.html", "HTML", 0, 25, 0, 0, 0, 0, 0, 0, 0, 0, 25
+"Total", "-", 28, 984, 0, 476, 467, 2, 14, 2171, 35, 155, 4332
