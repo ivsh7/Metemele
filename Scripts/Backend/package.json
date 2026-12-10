@@ -1,0 +1,19 @@
+{
+  "name": "metemele-ai-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "API ИИ-помощника платформы MeTeMeLe",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --env-file-if-exists=.env server.js",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

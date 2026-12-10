@@ -1,0 +1,14 @@
+{
+  "name": "metemele-ai",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true },
+  "vars": {
+    // "*" — любой сайт может звать API. Когда сайт будет на GitHub Pages,
+    // замените на адрес сайта, например "https://iamfrombelarus.github.io".
+    "ALLOWED_ORIGINS": "*",
+    "ORCA_MODEL": "orcarouter/free"
+  }
+}
