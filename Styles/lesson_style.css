@@ -107,6 +107,13 @@ figcaption
     background-color: var(--hc);
     font-size: 2em;
     box-shadow: 0 0 20px var(--hc);
+    transition: transform 0.45s ease-out, margin-top 0.45s ease-out;
+}
+
+.chat-bot button:hover
+{
+    transform: scale(1.15);
+    margin-top: 10px;
 }
 
 .chat-bot textarea
@@ -118,6 +125,13 @@ figcaption
     color: var(--bc);
     box-shadow: 0 0 20px var(--hc);
     font-size: 2em;
+    transition: transform 0.45s ease-out, margin 0.45s ease-out;
+}
+
+.chat-bot textarea:hover
+{
+    transform: scale(1.15);
+    margin: 10px 40px 10px 40px;
 }
 
 .chat-bot textarea::placeholder
