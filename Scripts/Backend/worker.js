@@ -2,7 +2,7 @@
 // Задеплоить: npx wrangler deploy
 // Секреты:   npx wrangler secret put ORCAROUTER_API_KEY
 
-import { askAI, createLimiter, clientIp, corsHeaders, errorPayload, parseChatRequest } from "./ai.js";
+import { askForReply, createLimiter, clientIp, corsHeaders, errorPayload, parseChatRequest } from "./ai.js";
 
 const checkLimit = createLimiter();
 
@@ -32,6 +32,8 @@ export default {
             "POST /api/chat": "вопрос по тексту урока",
             "GET /health": "проверка, что сервис работает",
           },
+          workersAI: Boolean(env.AI),
+          model: env.WORKERS_AI_MODEL,
         },
         200,
         cors,
@@ -64,14 +66,16 @@ export default {
 
     try {
       const { lesson, messages } = parseChatRequest(body);
-      const { reply, model } = await askAI({
+      const { reply, model, provider } = await askForReply({
+        ai: env.AI,
+        aiModel: env.WORKERS_AI_MODEL,
         lesson,
         messages,
         apiKey: env.ORCAROUTER_API_KEY,
         baseUrl: env.ORCA_BASE_URL,
         model: env.ORCA_MODEL,
       });
-      return json({ ok: true, reply, model, requestId: id }, 200, cors);
+      return json({ ok: true, reply, model, provider, requestId: id }, 200, cors);
     } catch (error) {
       console.error(id, error.code || "", error.message);
       const extra = error.retryAfter ? { ...cors, "Retry-After": String(Math.ceil(error.retryAfter)) } : cors;

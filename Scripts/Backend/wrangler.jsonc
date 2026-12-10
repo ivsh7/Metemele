@@ -5,10 +5,14 @@
   "workers_dev": true,
   "preview_urls": false,
   "observability": { "enabled": true },
+  // Бесплатный Workers AI: 10 000 Neurons в день, ключ и карта не нужны.
+  "ai": { "binding": "AI" },
   "vars": {
     // "*" — любой сайт может звать API. Когда сайт будет на GitHub Pages,
     // замените на адрес сайта, например "https://iamfrombelarus.github.io".
     "ALLOWED_ORIGINS": "*",
+    "WORKERS_AI_MODEL": "@cf/openai/gpt-oss-20b",
+    // Запасной провайдер, если Workers AI вернул ошибку.
     "ORCA_MODEL": "orcarouter/free"
   }
 }
