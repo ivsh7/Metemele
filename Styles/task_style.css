@@ -169,19 +169,15 @@ h1
     font-size: 1.2em;
     color: var(--bc);
     background-color: rgb(16, 154, 16);
-    box-shadow: 0 0 20px var(--mc);
+    box-shadow: 0 0 20px rgb(16, 154, 16);
     cursor: pointer;
-    transition: background-color 0.25s ease-out;
+    transition: background-color 0.25s ease-out, box-shadow 0.25s ease-out;
 }
 
 .tasks-buttons button:hover
 {
     background-color: var(--hc);
-}
-
-.tasks-reset
-{
-    background-color: var(--mc);
+    box-shadow: 0 0 20px var(--mc);
 }
 
 @media (max-width: 640px)
