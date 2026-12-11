@@ -42,6 +42,8 @@ html
     background-color: var(--bc);
     scrollbar-gutter: stable;
     scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
 }
 
 body
@@ -218,12 +220,6 @@ nav
 
 /* Адаптивность: общие правила для узких экранов */
 
-html
-{
-    -webkit-text-size-adjust: 100%;
-    text-size-adjust: 100%;
-}
-
 body
 {
     overflow-x: hidden;
@@ -261,6 +257,11 @@ figure
         margin-inline: auto;
         margin-block: 24px;
         padding-inline: 12px;
+    }
+
+    .main-wrap
+    {
+        width: 100%;
     }
 
     .head-text

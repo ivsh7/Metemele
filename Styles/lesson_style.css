@@ -156,6 +156,12 @@ figcaption
         max-width: 100%;
     }
 
+    nav
+    {
+        width: 100%;
+        max-width: 100%;
+    }
+
     figure
     {
         width: 90vw;
@@ -186,10 +192,22 @@ figcaption
         padding-inline: 4px;
     }
 
+    .main-les-block
+    {
+        font-size: 100%;
+    }
+
     figure
     {
         width: calc(100vw - 24px);
         border-width: 3px;
+        font-size: 1.1em;
+    }
+
+    figcaption
+    {
+        text-align: center;
+        padding-inline: 6px;
     }
 
     .chat-bot .main-block
