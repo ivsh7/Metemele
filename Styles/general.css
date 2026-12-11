@@ -65,18 +65,20 @@ nav
 
 .back-link
 {
+    box-sizing: border-box;
     position: fixed;
     top: 24px;
     left: 24px;
     z-index: 1000;
     text-decoration: none;
-    display: block;
-    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     border-radius: 20px;
-    padding: 10px 14px 17px 14px;
+    padding: 0;
     margin: 10px;
-    width: 25px;
-    height: 25px;
+    width: 50px;
+    height: 50px;
     transform: scale(1.7);
     background-color: var(--mc);
     color: var(--bc);
@@ -93,18 +95,20 @@ nav
 
 .up-link
 {
+    box-sizing: border-box;
     position: fixed;
     bottom: 24px;
     right: 24px;
     z-index: 1000;
     text-decoration: none;
-    display: block;
-    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     border-radius: 20px;
-    padding: 10px 14px 17px 14px;
+    padding: 0;
     margin: 10px;
-    width: 25px;
-    height: 25px;
+    width: 50px;
+    height: 50px;
     transform: scale(1.7);
     background-color: var(--mc);
     color: var(--bc);
@@ -117,6 +121,14 @@ nav
     transform: scale(2.05);
     background-color: var(--hc);
     box-shadow: 0 0px 60px var(--hc);
+}
+
+.back-link img,
+.up-link img
+{
+    display: block;
+    width: 24px;
+    height: 24px;
 }
 
 .head-text
@@ -407,13 +419,19 @@ figure
     {
         top: 8px;
         left: 8px;
-        width: 20px;
-        height: 20px;
-        padding: 8px 11px 14px 11px;
+        width: 40px;
+        height: 40px;
+        padding: 0;
         margin: 6px;
-        font-size: 22px;
         transform: scale(1.1);
         box-shadow: 0 0 20px var(--mc);
+    }
+
+    .back-link img,
+    .up-link img
+    {
+        width: 20px;
+        height: 20px;
     }
 
     .back-link:hover,
