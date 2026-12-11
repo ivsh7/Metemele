@@ -1,3 +1,5 @@
+/* Стили страницы «Задания и тесты». Карточки и сетка — из metemele_style.css */
+
 header
 {
     display: flex;
@@ -5,4 +7,33 @@ header
     align-items: center;
     width: fit-content;
     margin: 10px auto;
+}
+
+.les-card.is-soon .les-img
+{
+    opacity: 0.7;
+}
+
+.les-soon
+{
+    display: block;
+    text-align: center;
+    color: var(--sc);
+    background-color: rgba(121, 54, 138, 0.6);
+    border: dashed 2px var(--mc);
+    border-radius: 20px;
+    padding: 2px 10px;
+    font-style: normal;
+    font-weight: bold;
+    cursor: default;
+}
+
+@media (max-width: 1100px)
+{
+    header
+    {
+        width: auto;
+        max-width: 100%;
+        padding-inline: 12px;
+    }
 }
