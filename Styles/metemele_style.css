@@ -56,6 +56,8 @@ main
 {
     border: solid 7px var(--bc);
     border-radius: 35px;
+    max-width: 100%;
+    height: auto;
 }
 
 .les-card
@@ -87,4 +89,52 @@ main
 .les-start:hover
 {
     background-color: rgb(7, 128, 7);
+}
+
+/* Планшеты */
+
+@media (max-width: 1100px)
+{
+    header
+    {
+        width: auto;
+        max-width: 100%;
+        padding-inline: 12px;
+    }
+
+    .les-wrap
+    {
+        grid-template-columns: repeat(2, 1fr);
+        width: 96%;
+    }
+}
+
+/* Телефоны */
+
+@media (max-width: 640px)
+{
+    .les-wrap-head
+    {
+        font-size: 1.7em;
+        text-align: center;
+        padding-inline: 8px;
+    }
+
+    .les-wrap
+    {
+        grid-template-columns: 1fr;
+        width: 94%;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .les-card
+    {
+        font-size: 1.1em;
+    }
+
+    .les-img
+    {
+        width: 100%;
+    }
 }

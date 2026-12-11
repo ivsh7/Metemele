@@ -143,3 +143,57 @@ figcaption
 {
     background-color: var(--mc);
 }
+
+/* Планшеты */
+
+@media (max-width: 1100px)
+{
+    header,
+    .main-les-block,
+    .chat-bot
+    {
+        width: auto;
+        max-width: 100%;
+    }
+
+    figure
+    {
+        width: 90vw;
+        max-width: 800px;
+    }
+
+    figure img
+    {
+        width: 100%;
+        height: auto;
+    }
+
+    .chat-bot h1
+    {
+        text-align: center;
+        padding-inline: 10px;
+    }
+}
+
+/* Телефоны */
+
+@media (max-width: 640px)
+{
+    header,
+    .main-les-block,
+    .chat-bot
+    {
+        padding-inline: 4px;
+    }
+
+    figure
+    {
+        width: calc(100vw - 24px);
+        border-width: 3px;
+    }
+
+    .chat-bot .main-block
+    {
+        width: 100%;
+    }
+}
