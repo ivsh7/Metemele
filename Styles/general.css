@@ -186,14 +186,14 @@ nav
     border-radius: 0;
 }
 
-.mbs
-{
-    border-radius: 20px;
-}
-
 .mbl
 {
     border-radius: 0 0 20px 20px;
+}
+
+.mbs
+{
+    border-radius: 20px;
 }
 
 .nav-link
