@@ -17,6 +17,7 @@ h1
 .task
 {
     max-width: 900px;
+    overflow-wrap: break-word;
     margin: 24px auto;
     padding: 20px;
     background-color: var(--mc);
@@ -51,13 +52,6 @@ h1
     width: 100%;
     height: auto;
     border-radius: 12px;
-}
-
-.task figcaption
-{
-    color: var(--bc);
-    text-align: center;
-    padding: 6px;
 }
 
 .option
@@ -176,8 +170,21 @@ h1
 
 .tasks-buttons button:hover
 {
-    background-color: var(--hc);
-    box-shadow: 0 0 20px var(--mc);
+    background-color: rgb(7, 128, 7);
+    box-shadow: 0 0 20px rgb(7, 128, 7);
+}
+
+@media (max-width: 1100px)
+{
+    .task
+    {
+        padding: 16px;
+    }
+
+    .task figure
+    {
+        max-width: 100%;
+    }
 }
 
 @media (max-width: 640px)

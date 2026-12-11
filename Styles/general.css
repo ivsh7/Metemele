@@ -35,6 +35,7 @@
 {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 html
@@ -55,9 +56,11 @@ body
 nav
 {
     display: flex;
-    flex-flow: row, wrap;
+    flex-flow: row wrap;
     justify-content: space-between;
-    width: 120%;
+    width: 100%;
+    max-width: 100%;
+    gap: 10px;
 }
 
 .back-link
@@ -234,6 +237,13 @@ img
 figure
 {
     max-width: calc(100vw - 40px);
+}
+
+.main-text,
+.main-block
+{
+    max-width: 100%;
+    overflow-wrap: break-word;
 }
 
 /* Планшеты */
