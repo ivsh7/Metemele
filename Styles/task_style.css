@@ -1,0 +1,214 @@
+body
+{
+    color: var(--sc);
+    padding: 20px;
+}
+
+h1
+{
+    font-family: "Pattaya", sans-serif;
+    font-size: 3em;
+    color: var(--mc);
+    text-shadow: 4px 4px 20px var(--mc);
+    text-align: center;
+    margin-block: 30px 10px;
+}
+
+.task
+{
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 20px;
+    background-color: var(--mc);
+    border: solid 5px var(--mc);
+    border-radius: 20px;
+    box-shadow: 0 0 40px var(--mc);
+    color: var(--bc);
+}
+
+.task h2
+{
+    font-family: "Pattaya", sans-serif;
+    font-size: 1.6em;
+    color: var(--bc);
+    margin-block-end: 12px;
+}
+
+.task figure
+{
+    width: 100%;
+    max-width: 600px;
+    margin: 10px auto 18px auto;
+    border: solid 4px var(--hc);
+    border-radius: 16px;
+    background-color: var(--hc);
+    box-shadow: none;
+    font-size: 1em;
+}
+
+.task figure img
+{
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.task figcaption
+{
+    color: var(--bc);
+    text-align: center;
+    padding: 6px;
+}
+
+.option
+{
+    display: block;
+    padding: 10px 12px;
+    margin-block: 8px;
+    border-radius: 12px;
+    background-color: rgba(0, 0, 0, 0.12);
+    cursor: pointer;
+    transition: background-color 0.25s ease-out;
+}
+
+.option:hover
+{
+    background-color: rgba(0, 0, 0, 0.25);
+}
+
+.option input
+{
+    margin-inline-end: 10px;
+}
+
+.task input[type="text"],
+.task input[type="number"]
+{
+    width: 100%;
+    max-width: 420px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--sc);
+    color: var(--bc);
+    font-family: "Cormorant", serif;
+    font-size: 1em;
+}
+
+.option.is-right
+{
+    background-color: rgba(16, 154, 16, 0.45);
+}
+
+.option.is-wrong
+{
+    background-color: rgba(200, 30, 30, 0.45);
+}
+
+.task.is-correct
+{
+    border-color: rgb(16, 154, 16);
+}
+
+.task.is-wrong
+{
+    border-color: rgb(190, 40, 40);
+}
+
+.task-feedback
+{
+    margin-block-start: 12px;
+    font-weight: bold;
+}
+
+.task.is-correct .task-feedback
+{
+    color: rgb(6, 70, 6);
+}
+
+.task.is-wrong .task-feedback
+{
+    color: rgb(120, 10, 10);
+}
+
+.is-hidden
+{
+    display: none;
+}
+
+.tasks-panel
+{
+    max-width: 900px;
+    margin: 30px auto 60px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.tasks-summary
+{
+    font-size: 1.4em;
+    color: var(--sc);
+    text-align: center;
+}
+
+.tasks-buttons
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.tasks-buttons button
+{
+    border: none;
+    border-radius: 20px;
+    padding: 12px 28px;
+    font-size: 1.2em;
+    color: var(--bc);
+    background-color: rgb(16, 154, 16);
+    box-shadow: 0 0 20px var(--mc);
+    cursor: pointer;
+    transition: background-color 0.25s ease-out;
+}
+
+.tasks-buttons button:hover
+{
+    background-color: var(--hc);
+}
+
+.tasks-reset
+{
+    background-color: var(--mc);
+}
+
+@media (max-width: 640px)
+{
+    body
+    {
+        padding: 10px;
+    }
+
+    h1
+    {
+        font-size: 2em;
+    }
+
+    .task
+    {
+        padding: 12px;
+        border-width: 3px;
+    }
+
+    .task h2
+    {
+        font-size: 1.3em;
+    }
+
+    .tasks-buttons button
+    {
+        width: 100%;
+    }
+}

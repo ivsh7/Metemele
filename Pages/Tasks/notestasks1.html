@@ -1,65 +1,69 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Pattaya&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../../Styles/general.css?v=2"/>
-    <style rel="stylesheet" href="../../Styles/task_style.css?v=2"></style>
-    <title>Document</title>
+    <link rel="stylesheet" href="../../Styles/general.css?v=3"/>
+    <link rel="stylesheet" href="../../Styles/task_style.css?v=3"/>
+    <title>Задания: Что такое ноты?</title>
 </head>
 <body>
-    <h1>Заголовок теста</h1>
+    <a class="back-link" href="../MeteLessons/notesles1.html"><img src="../../Images/back.svg" alt="Вернуться к уроку"></a>
+    <h1>Задания по уроку «Что такое ноты?»</h1>
+
     <section class="task">
-        <h2>Заголовок задания 1</h2>
-        <input type="radiobox" value="1">Вариант 1
-        <input type="radiobox" value="2">Вариант 2
-        <input type="radiobox" value="3">Вариант 3
+        <h2>Задание 1. Из каких частей состоит нота?</h2>
+        <label class="option"><input type="radio" name="t1" value="1" data-correct> Головка, штиль и флажок</label>
+        <label class="option"><input type="radio" name="t1" value="2"> Скрипичный и басовый ключи</label>
+        <label class="option"><input type="radio" name="t1" value="3"> Тон и полутон</label>
     </section>
+
     <section class="task">
-        <h2>Заголовок задания 2</h2>
-        <input type="checkbox" value="1">Вариант 1
-        <input type="checkbox" value="2">Вариант 2
-        <input type="checkbox" value="3">Вариант 3
+        <h2>Задание 2. Какие части есть у восьмой ноты?</h2>
+        <label class="option"><input type="checkbox" value="1" data-correct> Головка</label>
+        <label class="option"><input type="checkbox" value="2" data-correct> Штиль</label>
+        <label class="option"><input type="checkbox" value="3" data-correct> Флажок</label>
+        <label class="option"><input type="checkbox" value="4"> Размер такта</label>
     </section>
+
     <section class="task">
-        <h2>Заголовок задания 3</h2>
+        <h2>Задание 3. Что отмечено красным цветом на рисунке?</h2>
         <figure>
-            <img src="" alt="Картинка">
-            <figcaption>
-                Изображение к заданию (необязательно для каждого задания)
-            </figcaption>
+            <img src="../../Images/Mete/notes/notesles1/2.png" alt="Головка, штиль и флажок на примере восьмой ноты">
+            <figcaption>Части ноты восьмой длительности</figcaption>
         </figure>
-        <input type="radiobox" value="1">Вариант 1
-        <input type="radiobox" value="2">Вариант 2
-        <input type="radiobox" value="3">Вариант 3
+        <label class="option"><input type="radio" name="t3" value="1"> Головка</label>
+        <label class="option"><input type="radio" name="t3" value="2"> Штиль</label>
+        <label class="option"><input type="radio" name="t3" value="3" data-correct> Флажок</label>
     </section>
+
     <section class="task">
-        <h2>Заголовок задания 4</h2>
+        <h2>Задание 4. У каких нот на рисунке есть флажок?</h2>
         <figure>
-            <img src="" alt="Картинка">
-            <figcaption>
-                Изображение к заданию (необязательно для каждого задания)
-            </figcaption>
+            <img src="../../Images/Mete/notes/notesles1/3.png" alt="Ряд длительностей от целой ноты до шестьдесят четвёртой">
+            <figcaption>Ряд длительностей — от целой ноты до шестьдесят четвёртой</figcaption>
         </figure>
-        <input type="checkbox" value="1">Вариант 1
-        <input type="checkbox" value="2">Вариант 2
-        <input type="checkbox" value="3">Вариант 3
+        <label class="option"><input type="checkbox" value="1"> Целая</label>
+        <label class="option"><input type="checkbox" value="2" data-correct> Восьмая</label>
+        <label class="option"><input type="checkbox" value="3" data-correct> Шестнадцатая</label>
+        <label class="option"><input type="checkbox" value="4"> Бревис</label>
     </section>
+
     <section class="task">
-        <h2>Заголовок задания 5</h2>
-        <input type="text" placeholder="Введите свой ответ">
+        <h2>Задание 5. Как в народе называют флажок?</h2>
+        <input type="text" data-answer="хвостик|хвост" placeholder="Введите свой ответ">
     </section>
+
     <section class="task">
-        <h2>Заголовок задания 6</h2>
+        <h2>Задание 6. Из скольких частей состоит нота на рисунке? Напишите число.</h2>
         <figure>
-            <img src="" alt="Картинка">
-            <figcaption>
-                Изображение к заданию (необязательно для каждого задания)
-            </figcaption>
+            <img src="../../Images/Mete/notes/notesles1/2.png" alt="Головка, штиль и флажок на примере восьмой ноты">
+            <figcaption>Части ноты восьмой длительности</figcaption>
         </figure>
-        <input type="text" placeholder="Введите свой ответ">
+        <input type="text" data-answer="3|три" placeholder="Введите свой ответ">
     </section>
+
     <script src="../../Scripts/task.js"></script>
 </body>
 </html>
