@@ -5,7 +5,8 @@ header
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: fit-content;
+    width: 1300px;
+    max-width: 100%;
     margin: 10px auto;
 }
 
@@ -35,5 +36,18 @@ header
         width: auto;
         max-width: 100%;
         padding-inline: 12px;
+    }
+
+    .les-soon
+    {
+        font-size: 1em;
+    }
+}
+
+@media (max-width: 640px)
+{
+    .les-soon
+    {
+        font-size: 0.95em;
     }
 }

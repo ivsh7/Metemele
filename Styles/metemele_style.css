@@ -1,6 +1,8 @@
 header
 {
     width: 1300px;
+    max-width: 100%;
+    padding-inline: 12px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -106,6 +108,18 @@ main
     {
         grid-template-columns: repeat(2, 1fr);
         width: 96%;
+        max-width: 96%;
+    }
+
+    .les-card
+    {
+        font-size: 1.2em;
+    }
+
+    .les-wrap-head
+    {
+        text-align: center;
+        padding-inline: 8px;
     }
 }
 
