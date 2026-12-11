@@ -181,6 +181,11 @@ nav
     border-radius: 20px 20px 0 0;
 }
 
+.mbm
+{
+    border-radius: 0;
+}
+
 .mbs
 {
     border-radius: 20px;
