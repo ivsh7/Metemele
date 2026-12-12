@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300" role="img" aria-label="Знак перед нотой">
+  <rect width="420" height="300" fill="#f7f3ea"/>
+
+  <!-- нотный стан -->
+  <g stroke="#333" stroke-width="2">
+    <line x1="40" y1="110" x2="380" y2="110"/>
+    <line x1="40" y1="130" x2="380" y2="130"/>
+    <line x1="40" y1="150" x2="380" y2="150"/>
+    <line x1="40" y1="170" x2="380" y2="170"/>
+    <line x1="40" y1="190" x2="380" y2="190"/>
+  </g>
+
+  <!-- бекар перед нотой -->
+  <g transform="translate(150,88)" fill="#222">
+    <rect x="14" y="8" width="8" height="79"/>
+    <rect x="52" y="38" width="8" height="82"/>
+    <rect x="14" y="38" width="50" height="9"/>
+    <rect x="14" y="78" width="50" height="9"/>
+  </g>
+
+  <!-- нота -->
+  <g transform="translate(280,150)">
+    <ellipse cx="0" cy="0" rx="14" ry="10" transform="rotate(-20)" fill="#222"/>
+    <rect x="12" y="-60" width="4" height="60" fill="#222"/>
+  </g>
+</svg>

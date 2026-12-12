@@ -507,4 +507,12 @@ figure
         color: var(--mc);
         text-shadow: 4px 4px 20px var(--mc);
     }
+
+    .chat-bot .main-block:hover,
+    .chat-bot button:hover,
+    .chat-bot textarea:hover
+    {
+        background-color: var(--hc);
+        transform: none;
+    }
 }

@@ -93,6 +93,16 @@ main
     background-color: rgb(7, 128, 7);
 }
 
+.les-start.les-complete
+{
+    background-color: rgb(110, 125, 110);
+}
+
+.les-start.les-complete:hover
+{
+    background-color: rgb(95, 110, 95);
+}
+
 /* Планшеты */
 
 @media (max-width: 1100px)
