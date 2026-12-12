@@ -207,16 +207,39 @@ figcaption
         height: auto;
     }
 
+    .chat-bot h1
+    {
+        font-size: clamp(2em, 5vw, 3em);
+        text-align: center;
+        padding-inline: 10px;
+    }
+
+    .chat-bot .main-block
+    {
+        width: 100%;
+        max-width: 720px;
+    }
+
     .chat-bot button,
     .chat-bot textarea
     {
+        width: 100%;
         max-width: 100%;
+        font-size: 1.5em;
     }
 
-    .chat-bot h1
+    .chat-bot textarea:hover
     {
-        text-align: center;
-        padding-inline: 10px;
+        margin: 0;
+    }
+
+    .ai-reply
+    {
+        width: 100%;
+        font-size: 1.3em;
+        max-height: 50vh;
+        overflow-y: auto;
+        overflow-wrap: anywhere;
     }
 }
 
@@ -249,8 +272,39 @@ figcaption
         padding-inline: 6px;
     }
 
+    .chat-bot h1
+    {
+        font-size: 1.8em;
+        max-width: 100%;
+    }
+
     .chat-bot .main-block
     {
         width: 100%;
+        max-width: 100%;
+        padding: 14px;
+        gap: 8px;
+    }
+
+    .chat-bot button,
+    .chat-bot textarea
+    {
+        width: 100%;
+        max-width: 100%;
+        font-size: 1em;
+    }
+
+    .chat-bot button:hover
+    {
+        transform: none;
+        margin-top: 0;
+    }
+
+    .ai-reply
+    {
+        width: 100%;
+        max-height: 45vh;
+        overflow-y: auto;
+        overflow-wrap: anywhere;
     }
 }
