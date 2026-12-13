@@ -205,6 +205,7 @@
 
         panel.querySelector('.tasks-check').addEventListener('click', function () {
             var correct = 0;
+            var stats = window.MeTeStats;
 
             allTasks.forEach(function (task) {
                 if (checkTask(task).ok) {
@@ -213,6 +214,10 @@
             });
 
             summary.textContent = 'Верных заданий: ' + correct + ' из ' + allTasks.length;
+
+            if (stats) {
+                stats.addAttempt(stats.categoryFromPage(), correct, allTasks.length - correct);
+            }
         });
 
         panel.querySelector('.tasks-reset').addEventListener('click', function () {
