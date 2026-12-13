@@ -6,3 +6,66 @@ header
     width: fit-content;
     margin: 10px auto;
 }
+
+.stat-card
+{
+    justify-content: flex-start;
+}
+
+.stat-value
+{
+    color: antiquewhite;
+    font-size: 2.6em;
+    line-height: 1.1;
+    text-align: center;
+    margin-block: 6px 12px;
+}
+
+.stat-row
+{
+    margin-block: 4px;
+}
+
+.stat-soon
+{
+    margin-top: auto;
+}
+
+/* Планшеты */
+
+@media (max-width: 1100px)
+{
+    header
+    {
+        width: auto;
+        max-width: 100%;
+        padding-inline: 12px;
+    }
+}
+
+/* Телефоны */
+
+@media (max-width: 640px)
+{
+    .stat-value
+    {
+        font-size: 2.2em;
+    }
+}
+
+.stat-clear
+{
+    margin-top: 16px;
+    padding: 10px 20px;
+    font-size: 1.1em;
+    color: antiquewhite;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.stat-clear:hover
+{
+    background: rgba(255, 255, 255, 0.16);
+}
