@@ -154,6 +154,7 @@ nav
     flex-direction: column;
     color: var(--bc);
     font-size: 1.5em;
+    gap: 32px;
 }
 
 
@@ -194,6 +195,22 @@ nav
 .mbs
 {
     border-radius: 20px;
+}
+
+/* Группа блоков подряд выглядит как одна карточка */
+.main-block.mbf
+{
+    margin-bottom: 0;
+}
+
+.main-block.mbm
+{
+    margin-block: 0;
+}
+
+.main-block.mbl
+{
+    margin-top: 0;
 }
 
 .nav-link
