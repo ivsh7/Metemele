@@ -5,6 +5,15 @@ header
     align-items: center;
     width: fit-content;
     margin: 10px auto;
+    width: 90%;
+}
+
+.main-wrap
+{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 95%;
 }
 
 .stat-card
@@ -14,7 +23,7 @@ header
 
 .stat-value
 {
-    color: antiquewhite;
+    color: var(--bc);
     font-size: 2.6em;
     line-height: 1.1;
     text-align: center;
@@ -57,15 +66,18 @@ header
 {
     margin-top: 16px;
     padding: 10px 20px;
-    font-size: 1.1em;
-    color: antiquewhite;
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    border-radius: 8px;
+    font-size: 1.5em;
+    color: var(--bc);
+    background: rgb(203, 23, 23);
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgb(203, 23, 23);
+    transition: background-color 0.35s ease, box-shadow 0.35s ease;
     cursor: pointer;
 }
 
 .stat-clear:hover
 {
-    background: rgba(255, 255, 255, 0.16);
+    background: rgb(152, 20, 20);
+    box-shadow: 0 0 40px rgb(152, 20, 20);
 }
