@@ -27,6 +27,13 @@ main
     align-items: center;
 }
 
+.main-text
+{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
 .main-wrap
 {
     display: flex;
@@ -34,6 +41,7 @@ main
     justify-content: left;
     align-items: center;
     width: 95%;
+    gap: 16px;
 }
 
 .les-wrap-head
