@@ -19,7 +19,7 @@ header
 {
     display: block;
     text-align: center;
-    color: var(--sc);
+    color: var(--bc);
     background-color: rgba(121, 54, 138, 0.6);
     border: dashed 2px var(--mc);
     border-radius: 20px;

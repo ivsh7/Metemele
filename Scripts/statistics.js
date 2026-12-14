@@ -47,7 +47,7 @@
         box.className = 'les-card stat-card';
         head.className = 'les-head cormorant';
         head.textContent = title;
-        number.className = 'stat-value cormorant';
+        number.className = 'stat-value bodoni';
         number.textContent = String(value);
 
         box.appendChild(head);
