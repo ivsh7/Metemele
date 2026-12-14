@@ -51,7 +51,7 @@ figure
 figure:hover
 {
     background-color: var(--hc);
-    margin-block: 50px;
+    margin-block: 10%;
     transform: scale(1.15);
     box-shadow: 0 0 80px var(--hc);
     border: solid 5px var(--hc);
