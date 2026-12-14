@@ -10,13 +10,13 @@
         { id: 'dynamics', title: 'Динамика и штрихи', block: 'mete', total: 0 },
         { id: 'intervals', title: 'Интервалы', block: 'mete', total: 0 },
         { id: 'chords', title: 'Основные аккорды', block: 'mete', total: 0 },
-        { id: 'epochs', title: 'Музыкальные эпохи', block: 'mele', total: 6 },
-        { id: 'genres', title: 'Жанры и формы', block: 'mele', total: 3 },
-        { id: 'composers', title: 'Великие композиторы', block: 'mele', total: 4 },
-        { id: 'russian', title: 'Русская музыка', block: 'mele', total: 3 },
-        { id: 'belarus', title: 'Музыка Беларуси', block: 'mele', total: 4 },
-        { id: 'georgia', title: 'Музыка Грузии', block: 'mele', total: 4 },
-        { id: 'armenia', title: 'Музыка Армении', block: 'mele', total: 4 }
+        { id: 'epochs', title: 'Музыкальные эпохи', block: 'mele', total: 14 },
+        { id: 'genres', title: 'Жанры и формы', block: 'mele', total: 10 },
+        { id: 'composers', title: 'Великие композиторы', block: 'mele', total: 14 },
+        { id: 'russian', title: 'Русская музыка', block: 'mele', total: 10 },
+        { id: 'belarus', title: 'Музыка Беларуси', block: 'mele', total: 10 },
+        { id: 'georgia', title: 'Музыка Грузии', block: 'mele', total: 10 },
+        { id: 'armenia', title: 'Музыка Армении', block: 'mele', total: 10 }
     ];
 
     function emptyCategory() {
