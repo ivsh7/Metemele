@@ -58,7 +58,10 @@ main
 {
     border: solid 7px var(--bc);
     border-radius: 35px;
+    width: 100%;
     max-width: 100%;
+    aspect-ratio: 450 / 252;
+    object-fit: cover;
     height: auto;
 }
 
