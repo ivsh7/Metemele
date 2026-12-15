@@ -5,11 +5,12 @@
     var STORAGE_KEY = 'metemele-stats';
 
     var CATEGORIES = [
-        { id: 'notes', title: 'Музыкальная нотация', block: 'mete', total: 6 },
-        { id: 'modes', title: 'Лады и тональности', block: 'mete', total: 0 },
-        { id: 'dynamics', title: 'Динамика и штрихи', block: 'mete', total: 0 },
-        { id: 'intervals', title: 'Интервалы', block: 'mete', total: 0 },
-        { id: 'chords', title: 'Основные аккорды', block: 'mete', total: 0 },
+        { id: 'notes', title: 'Музыкальная нотация', block: 'mete', total: 15 },
+        { id: 'modes', title: 'Лады и тональности', block: 'mete', total: 7 },
+        { id: 'dynamics', title: 'Динамика и штрихи', block: 'mete', total: 6 },
+        { id: 'intervals', title: 'Интервалы', block: 'mete', total: 7 },
+        { id: 'chords', title: 'Основные аккорды', block: 'mete', total: 6 },
+        { id: 'forms', title: 'Музыкальные формы', block: 'mete', total: 7 },
         { id: 'epochs', title: 'Музыкальные эпохи', block: 'mele', total: 14 },
         { id: 'genres', title: 'Жанры и формы', block: 'mele', total: 10 },
         { id: 'composers', title: 'Великие композиторы', block: 'mele', total: 14 },
