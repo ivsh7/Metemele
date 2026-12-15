@@ -1,78 +1,100 @@
 body
 {
-    color: var(--mc);
-    padding: 20px;
+    min-height: 100vh;
+    padding: 24px;
+    color: var(--sc);
+    line-height: 1.5;
 }
 
 h1
 {
+    max-width: 920px;
+    margin: 34px auto 20px;
+    padding-inline: 12px;
     font-family: "Pattaya", sans-serif;
-    font-size: 3em;
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    line-height: 1.15;
     color: var(--mc);
-    text-shadow: 4px 4px 20px var(--mc);
     text-align: center;
-    margin-block: 30px 10px;
+    text-shadow: 0 2px 18px rgba(165, 103, 186, 0.35);
+    overflow-wrap: anywhere;
 }
 
 .task
 {
-    max-width: 900px;
-    overflow-wrap: break-word;
-    margin: 24px auto;
-    padding: 20px;
+    max-width: 920px;
+    margin: 20px auto;
+    padding: 24px;
     background-color: var(--mc);
-    border: solid 5px var(--mc);
-    border-radius: 20px;
-    box-shadow: 0 0 40px var(--mc);
     color: var(--bc);
+    border: 2px solid var(--mc);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow-wrap: anywhere;
 }
 
 .task h2
 {
+    margin-bottom: 12px;
     font-family: "Pattaya", sans-serif;
-    font-size: 1.6em;
+    font-size: clamp(1.2rem, 2vw, 1.5rem);
+    line-height: 1.25;
     color: var(--bc);
-    margin-block-end: 12px;
 }
 
 .task figure
 {
     width: 100%;
     max-width: 600px;
-    margin: 10px auto 18px auto;
-    border: solid 4px var(--hc);
-    border-radius: 16px;
+    margin: 12px auto 18px;
+    border: 3px solid var(--hc);
+    border-radius: 12px;
     background-color: var(--hc);
     box-shadow: none;
     font-size: 1em;
+    overflow: hidden;
+}
+
+.task figure:hover
+{
+    transform: none;
+    margin: 12px auto 18px;
+    background-color: var(--hc);
+    border-color: var(--hc);
+    box-shadow: none;
 }
 
 .task figure img
 {
     width: 100%;
     height: auto;
-    border-radius: 12px;
+    border-radius: 0;
+    background-color: #fff;
 }
 
 .option
 {
-    display: block;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
     padding: 10px 12px;
     margin-block: 8px;
-    border-radius: 12px;
-    background-color: rgba(0, 0, 0, 0.12);
+    border-radius: 10px;
+    background-color: rgba(18, 18, 18, 0.12);
     cursor: pointer;
-    transition: background-color 0.25s ease-out;
+    transition: background-color 0.2s ease;
 }
 
 .option:hover
 {
-    background-color: rgba(0, 0, 0, 0.25);
+    background-color: rgba(18, 18, 18, 0.22);
 }
 
 .option input
 {
-    margin-inline-end: 10px;
+    flex-shrink: 0;
+    margin-top: 5px;
+    accent-color: var(--hc);
 }
 
 .task input[type="text"],
@@ -80,12 +102,12 @@ h1
 {
     width: 100%;
     max-width: 420px;
-    padding: 10px;
+    padding: 10px 12px;
     border: none;
     border-radius: 10px;
     background-color: var(--sc);
     color: var(--bc);
-    font-family: "Cormorant", serif;
+    font-family: inherit;
     font-size: 1em;
 }
 
@@ -132,17 +154,17 @@ h1
 
 .tasks-panel
 {
-    max-width: 900px;
-    margin: 30px auto 60px auto;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 16px;
+    max-width: 900px;
+    margin: 30px auto 60px;
 }
 
 .tasks-summary
 {
-    font-size: 1.4em;
+    font-size: 1.3em;
     color: var(--sc);
     text-align: center;
 }
@@ -157,28 +179,29 @@ h1
 
 .tasks-buttons button
 {
-    border: none;
-    border-radius: 20px;
     padding: 12px 28px;
-    font-size: 1.2em;
-    color: var(--bc);
-    background-color: rgb(16, 154, 16);
-    box-shadow: 0 0 20px rgb(16, 154, 16);
+    border: none;
+    border-radius: 14px;
+    background-color: rgb(31, 138, 59);
+    color: #fff;
+    font-family: inherit;
+    font-size: 1.1em;
     cursor: pointer;
-    transition: background-color 0.25s ease-out, box-shadow 0.25s ease-out;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .tasks-buttons button:hover
 {
-    background-color: rgb(7, 128, 7);
-    box-shadow: 0 0 20px rgb(7, 128, 7);
+    background-color: rgb(23, 111, 46);
+    box-shadow: 0 8px 26px rgba(0, 0, 0, 0.4);
 }
 
 @media (max-width: 1100px)
 {
     .task
     {
-        padding: 16px;
+        padding: 18px;
     }
 
     .task figure
@@ -196,18 +219,30 @@ h1
 
     h1
     {
-        font-size: 2em;
+        margin-top: 26px;
+        font-size: 1.9rem;
     }
 
     .task
     {
-        padding: 12px;
-        border-width: 3px;
+        margin: 14px auto;
+        padding: 14px;
+        border-width: 2px;
     }
 
     .task h2
     {
-        font-size: 1.3em;
+        font-size: 1.25rem;
+    }
+
+    .task figure
+    {
+        margin: 10px auto 14px;
+    }
+
+    .task figure:hover
+    {
+        margin: 10px auto 14px;
     }
 
     .tasks-buttons button

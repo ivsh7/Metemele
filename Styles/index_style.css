@@ -5,8 +5,10 @@ html
 
 body
 {
-    opacity: 0;
-    animation: FadeIn 0.65s ease-out 0.15s forwards;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
 }
 
 header
@@ -14,6 +16,44 @@ header
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: fit-content;
-    margin: 400px auto;
+    gap: 28px;
+    width: min(1200px, 100%);
+    margin: 0 auto;
+    padding: 32px 16px;
+}
+
+header .head-text
+{
+    font-size: clamp(3rem, 9vw, 6.5rem);
+}
+
+header nav
+{
+    max-width: 900px;
+}
+
+header .nav-link
+{
+    min-width: 220px;
+    max-width: 340px;
+    padding: 12px 18px;
+    font-size: clamp(16px, 1.2vw + 10px, 22px);
+}
+
+@media (max-width: 640px)
+{
+    header
+    {
+        gap: 20px;
+        padding: 24px 12px;
+    }
+
+    header .nav-link
+    {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        padding: 12px 14px;
+        font-size: 17px;
+    }
 }

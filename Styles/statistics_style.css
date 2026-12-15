@@ -3,17 +3,10 @@ header
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: fit-content;
-    margin: 10px auto;
-    width: 90%;
-}
-
-.main-wrap
-{
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    width: 95%;
+    gap: 14px;
+    width: min(1100px, 100%);
+    margin: 0 auto;
+    padding: 18px 12px 0;
 }
 
 .stat-card
@@ -23,16 +16,17 @@ header
 
 .stat-value
 {
-    color: var(--bc);
-    font-size: 2.6em;
+    margin-block: 4px 10px;
+    color: var(--sc);
+    font-size: clamp(2rem, 4vw, 2.6rem);
     line-height: 1.1;
     text-align: center;
-    margin-block: 6px 12px;
 }
 
 .stat-row
 {
-    margin-block: 4px;
+    margin-block: 2px;
+    color: rgba(244, 234, 216, 0.88);
 }
 
 .stat-soon
@@ -40,44 +34,50 @@ header
     margin-top: auto;
 }
 
-/* Планшеты */
+.stat-clear
+{
+    margin-top: 4px;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 12px;
+    background-color: rgb(190, 42, 42);
+    color: #fff;
+    font-family: inherit;
+    font-size: 1.1em;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.stat-clear:hover
+{
+    background-color: rgb(150, 28, 28);
+    box-shadow: 0 8px 26px rgba(0, 0, 0, 0.4);
+}
 
 @media (max-width: 1100px)
 {
     header
     {
-        width: auto;
-        max-width: 100%;
-        padding-inline: 12px;
+        padding: 14px 12px 0;
     }
 }
-
-/* Телефоны */
 
 @media (max-width: 640px)
 {
+    header
+    {
+        padding-inline: 8px;
+    }
+
     .stat-value
     {
-        font-size: 2.2em;
+        font-size: 2rem;
     }
-}
 
-.stat-clear
-{
-    margin-top: 16px;
-    padding: 10px 20px;
-    font-size: 1.5em;
-    color: var(--bc);
-    background: rgb(203, 23, 23);
-    border: none;
-    border-radius: 15px;
-    box-shadow: 0 0 20px rgb(203, 23, 23);
-    transition: background-color 0.35s ease, box-shadow 0.35s ease;
-    cursor: pointer;
-}
-
-.stat-clear:hover
-{
-    background: rgb(152, 20, 20);
-    box-shadow: 0 0 40px rgb(152, 20, 20);
+    .stat-clear
+    {
+        width: 100%;
+        max-width: 360px;
+    }
 }

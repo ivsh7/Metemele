@@ -1,59 +1,74 @@
-html
-{
-    font-size: 1.25em;
-}
-
 main
 {
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin: 10px auto;
-    width: auto;
-    max-width: 1300px;
-    padding-inline: 10px;
+    gap: 18px;
+    width: min(1200px, 100%);
+    margin: 0 auto;
+    padding: 20px 12px 40px;
+}
+
+main h1
+{
+    margin-top: 10px;
 }
 
 .features
 {
     list-style: none;
+    margin-top: 10px;
+    padding-left: 22px;
+}
+
+.features li
+{
+    margin-block: 6px;
+    line-height: 1.45;
+}
+
+.even::before,
+.odd::before
+{
+    display: inline-block;
+    margin-right: 8px;
+    color: var(--bc);
+    font-family: "Cormorant", Georgia, serif;
+    font-weight: bold;
+    font-style: italic;
 }
 
 .even::before
 {
-    font-family: "Cormorant", serif;
-    font-optical-sizing: auto;
-    font-weight: bold;
-    font-style: italic;
-    content: "♫ ";
-    color: var(--bc);
+    content: "♫";
+    margin-left: -22px;
+    width: 18px;
 }
 
 .odd::before
 {
-    font-family: "Cormorant", serif;
-    font-optical-sizing: auto;
-    font-weight: bold;
-    font-style: italic;
     content: "♬";
-    color: var(--bc);
+    margin-left: -22px;
+    width: 18px;
 }
 
 .email
 {
-    text-decoration: none;
-    color: rgb(0, 0, 152);
+    color: rgb(20, 20, 95);
+    font-weight: bold;
+    text-decoration: underline;
+    overflow-wrap: anywhere;
 }
 
 .email:hover
 {
-    color: rgb(255, 187, 61);
+    color: var(--sc);
 }
 
 @media (max-width: 640px)
 {
-    html
+    main
     {
-        font-size: 1em;
+        padding: 14px 8px 32px;
     }
 }
