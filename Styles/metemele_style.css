@@ -12,12 +12,7 @@ header
 nav
 {
     width: 100%;
-    justify-content: space-evenly;
-}
-
-.mbl
-{
-    margin-bottom: 30px;
+    justify-content: center;
 }
 
 main
@@ -31,7 +26,7 @@ main
 {
     display: flex;
     flex-direction: column;
-    gap: 32px;
+    gap: 0;
 }
 
 .main-wrap
