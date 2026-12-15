@@ -3,12 +3,10 @@
     from
     {
         opacity: 0;
-        transform: translateY(20px);
     }
     to
     {
         opacity: 1;
-        transform: translateY(0);
     }
 }
 
@@ -37,12 +35,16 @@
 {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 html
 {
     background-color: var(--bc);
     scrollbar-gutter: stable;
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
 }
 
 body
@@ -51,17 +53,33 @@ body
     animation: FadeIn 1s ease-out 0.15s forwards;
 }
 
+nav
+{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: stretch;
+    width: 100%;
+    max-width: 100%;
+    gap: 10px;
+}
+
 .back-link
 {
+    box-sizing: border-box;
     position: fixed;
+    top: 24px;
+    left: 24px;
+    z-index: 1000;
     text-decoration: none;
-    display: block;
-    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     border-radius: 20px;
-    padding: 10px 14px 17px 14px;
-    margin: 20px 0 0 30px;
-    width: 25px;
-    height: 25px;
+    padding: 0;
+    margin: 10px;
+    width: 50px;
+    height: 50px;
     transform: scale(1.7);
     background-color: var(--mc);
     color: var(--bc);
@@ -76,9 +94,47 @@ body
     box-shadow: 0 0px 60px var(--hc);
 }
 
+.up-link
+{
+    box-sizing: border-box;
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 1000;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    padding: 0;
+    margin: 10px;
+    width: 50px;
+    height: 50px;
+    transform: scale(1.7);
+    background-color: var(--mc);
+    color: var(--bc);
+    box-shadow: 0 0 40px var(--mc);
+    transition: box-shadow 0.35s ease-out, background-color 0.35s ease-out, transform 0.35s ease-out;
+}
+
+.up-link:hover
+{
+    transform: scale(2.05);
+    background-color: var(--hc);
+    box-shadow: 0 0px 60px var(--hc);
+}
+
+.back-link img,
+.up-link img
+{
+    display: block;
+    width: 24px;
+    height: 24px;
+}
+
 .head-text
 {
-    font-size: 4em;
+    font-size: 6em;
     color: var(--mc);
     text-shadow: 4px 4px 20px var(--mc);
     transition: color 0.75s ease-out, transform 0.75s ease-out, margin-block 0.75s ease-out, text-shadow 0.75s ease-out;
@@ -91,6 +147,109 @@ body
     transform: scale(1.45);
     margin-block: 15px;
     text-shadow: 4px 4px 20px var(--sc);
+}
+
+.main-text
+{
+    display: flex;
+    flex-direction: column;
+    color: var(--bc);
+    font-size: 1.5em;
+    gap: 0;
+}
+
+.main-block
+{
+    display: block;
+    padding: 40px;
+    margin: 20px 10px;
+    background-color: var(--mc);
+    box-shadow: 0 0 40px var(--mc);
+    font-size: 1.5em;
+    transition: transform 0.4s ease-out, box-shadow 0.4s ease-out, background-color 0.4s ease-out;
+}
+
+.main-block:hover
+{
+    background-color: var(--hc);
+    transform: scale(1.03);
+    box-shadow: 0 0 60px var(--hc);
+}
+
+.mbf
+{
+    border-radius: 20px 20px 0 0;
+}
+
+.mbm
+{
+    border-radius: 0;
+}
+
+.mbl
+{
+    border-radius: 0 0 20px 20px;
+}
+
+.mbs
+{
+    border-radius: 20px;
+}
+
+/* Группа блоков подряд выглядит как одна карточка */
+.main-block.mbf
+{
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.main-block.mbm
+{
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.main-block.mbl
+{
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.main-block.mbs
+{
+    margin: 20px 10px;
+}
+
+.nav-link
+{
+    text-decoration: none;
+    display: block;
+    flex: 0 1 auto;
+    min-width: 0;
+    max-width: min(100%, 720px);
+    overflow-wrap: anywhere;
+    text-align: center;
+    font-size: clamp(18px, 1.4vw + 8px, 28px);
+    line-height: 1.2;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: var(--mc);
+    color: var(--bc);
+    box-shadow: 0 0 40px var(--mc);
+    transition: transform 0.35s ease-out, box-shadow 0.35s ease-out, background-color 0.35s ease-out;
+}
+
+.nav-link:hover
+{
+    transform: translate(0, -10px);
+    background-color: var(--hc);
+    box-shadow: 0 0px 40px var(--hc);
+}
+
+.nav-sub
+{
+    font-size: 24px;
+    padding: 8px 12px;
 }
 
 .bodoni
@@ -115,10 +274,291 @@ body
     font-style: normal;
 }
 
-.cormorant
+/* Адаптивность: общие правила для узких экранов */
+
+body
 {
-    font-family: "Cormorant", serif;
-    font-optical-sizing: auto;
-    font-weight: bold;
-    font-style: italic;
+    overflow-x: hidden;
+}
+
+img
+{
+    max-width: 100%;
+    height: auto;
+}
+
+figure
+{
+    max-width: calc(100vw - 40px);
+}
+
+.main-text,
+.main-block
+{
+    max-width: 100%;
+    overflow-wrap: break-word;
+}
+
+/* Планшеты */
+
+@media (max-width: 1100px)
+{
+    nav
+    {
+        width: 100%;
+        max-width: 100%;
+        gap: 10px;
+        justify-content: center;
+    }
+
+    body header,
+    .main-les-block,
+    .chat-bot
+    {
+        width: auto;
+        max-width: 100%;
+        margin-inline: auto;
+        margin-block: 24px;
+        padding-inline: 12px;
+    }
+
+    .main-wrap
+    {
+        width: 100%;
+    }
+
+    .head-text
+    {
+        font-size: 4em;
+        text-align: center;
+        overflow-wrap: break-word;
+    }
+
+    .head-text:hover
+    {
+        transform: scale(1.15);
+    }
+
+    .main-text
+    {
+        font-size: 1.3em;
+        padding-inline: 10px;
+    }
+
+    .main-block
+    {
+        padding: 28px;
+        font-size: 1.3em;
+    }
+
+    .main-block:hover
+    {
+        transform: scale(1.03);
+    }
+
+    .nav-link
+    {
+        font-size: 22px;
+        padding: 8px 12px;
+    }
+
+    .back-link,
+    .up-link
+    {
+        top: 16px;
+        left: 16px;
+        transform: scale(1.3);
+    }
+
+    .up-link
+    {
+        top: auto;
+        bottom: 16px;
+        left: auto;
+        right: 16px;
+    }
+}
+
+/* Телефоны */
+
+@media (max-width: 640px)
+{
+    body header
+    {
+        margin-block: 20px;
+        padding-inline: 8px;
+    }
+
+    nav
+    {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .head-text
+    {
+        font-size: 2.6em;
+        margin-block: 10px;
+        text-align: center;
+    }
+
+    .head-text:hover
+    {
+        transform: scale(1.05);
+        margin-block: 10px;
+    }
+
+    .main-text
+    {
+        font-size: 1.1em;
+        padding-inline: 4px;
+    }
+
+    .main-block
+    {
+        padding: 18px;
+        margin: 10px 4px;
+        font-size: 1.1em;
+        line-height: 1.45;
+    }
+
+    .main-block.mbf
+    {
+        margin-top: 10px;
+        margin-bottom: 0;
+    }
+
+    .main-block.mbm
+    {
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+
+    .main-block.mbl
+    {
+        margin-top: 0;
+        margin-bottom: 10px;
+    }
+
+    .main-block.mbs
+    {
+        margin: 10px 4px;
+    }
+
+    .main-block:hover
+    {
+        transform: none;
+    }
+
+    .nav-link
+    {
+        font-size: 17px;
+        padding: 8px 14px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-link:hover
+    {
+        transform: none;
+    }
+
+    figure
+    {
+        max-width: calc(100vw - 16px);
+        margin-inline: 4px;
+    }
+
+    figure:hover
+    {
+        transform: none;
+        margin-block: 20px;
+    }
+
+    .back-link,
+    .up-link
+    {
+        top: 8px;
+        left: 8px;
+        width: 40px;
+        height: 40px;
+        padding: 0;
+        margin: 6px;
+        transform: scale(1.1);
+        box-shadow: 0 0 20px var(--mc);
+    }
+
+    .back-link img,
+    .up-link img
+    {
+        width: 20px;
+        height: 20px;
+    }
+
+    .back-link:hover,
+    .up-link:hover
+    {
+        transform: scale(1.2);
+    }
+
+    .up-link
+    {
+        top: auto;
+        bottom: 8px;
+        left: auto;
+        right: 8px;
+    }
+
+    .chat-bot h1
+    {
+        font-size: 2.4em;
+    }
+
+    .chat-bot button,
+    .chat-bot textarea
+    {
+        font-size: 1.2em;
+        max-width: 100%;
+    }
+
+    .chat-bot textarea:hover
+    {
+        transform: none;
+        margin: 0;
+    }
+
+    .ai-reply
+    {
+        font-size: 1.1em;
+    }
+}
+
+/* Устройства без наведения: убираем рост при касании */
+
+@media (hover: none)
+{
+    .main-block:hover,
+    figure:hover,
+    .nav-link:hover,
+    .back-link:hover,
+    .up-link:hover
+    {
+        transform: none;
+    }
+
+    .head-text:hover
+    {
+        transform: none;
+        color: var(--mc);
+        text-shadow: 4px 4px 20px var(--mc);
+    }
+
+    .chat-bot .main-block:hover,
+    .chat-bot button:hover,
+    .chat-bot textarea:hover
+    {
+        background-color: var(--hc);
+        transform: none;
+    }
 }

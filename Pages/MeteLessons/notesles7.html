@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Pattaya&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../Styles/general.css?v=11"/>
+    <link rel="stylesheet" href="../../Styles/lesson_style.css?v=6"/>
+    <title>Длительности нот</title>
+</head>
+<body>
+    <a class="back-link" href="../mete.html"><img src="../../Images/back.svg" alt="Вернуться назад"></a>
+    <a href="#" class="up-link"><img src="../../Images/up.svg" alt="Вернуться к началу страницы"></a>
+    <header>
+        <h1 class="head-text pattaya">Длительности нот</h1>
+        <nav>
+            <a class="nav-link cormorant" href="#a">Что такое длительность</a>
+            <a class="nav-link cormorant" href="#b">Ряд длительностей</a>
+            <a class="nav-link cormorant" href="#c">Как записывать</a>
+            <a class="nav-link cormorant" href="#d">Точка при длительности</a>
+            <a class="nav-link cormorant" href="#e">Итог</a>
+        </nav>
+    </header>
+    <div class="main-les-block">
+        <section class="main-text">
+            <div class="main-block mbf cormorant" id="a">
+                В самом первом уроке музыкальной теории мы упоминали длительности. Именно от длительности ноты зависит то, надо ли писать
+                штиль и флажок. Однако что такое длительность?
+            </div>
+            <div class="main-block mbm cormorant">
+                Длительность - характеристика ноты, показывающая, сколько она, собственно длится. Именно чередование нот разных длительностей
+                задаёт ритм произведения.
+            </div>
+            <div class="main-block mbl cormorant" id="b">
+                Все длительности связаны между собой: каждая следующая вдвое короче предыдущей. Ряд длительностей от длинных к коротким:
+                бревис, целая, половинная, четвертная, восьмая, шестнадцатая, тридцать вторая, шестьдесят четвёртая. Если четвертная длится, условно,
+                1 секунду, то половинная - 2 секунды, целая - 4 секунды, восьмая - 0.5 секунды, шестнадцатая - 0.25 секунды и так далее.
+                На иллюстрации ниже — этот ряд от целой до тридцать второй.
+            </div>
+            <figure>
+                <img src="../../Images/Mete/notes/notesles7/1.png" alt="Ряд длительностей нот">
+                <figcaption class="cormorant">Ряд длительностей</figcaption>
+            </figure>
+            <div class="main-block mbs cormorant" id="c">
+                Как записываются длительности? У каждой длительности есть головка. У всех, кроме целой и бревиса, есть штиль. У восьмой
+                и более коротких есть флажок (или балка, которая соединяет несколько таких нот). Именно эти три элемента — головка,
+                штиль и флажок — и показывают длительность.
+            </div>
+            <figure>
+                <img src="../../Images/Mete/notes/notesles7/2.png" alt="Как записываются длительности">
+                <figcaption class="cormorant">Пример записи нескольких длительностей</figcaption>
+            </figure>
+            <div class="main-block mbf cormorant" id="d">
+                Но иногда справа от длительности может быть поставлена точка. Что она означает? Она означает, что длительность, возле которой
+                она стоит, надо увеличить 1.5 раза, то есть добавить к ней её же половинку. К примеру, четвертная с точкой - это четверть +
+                восьмая, целая с точкой - половинная + целая, шестнадцатая с точкой - шестнадцатая + тридцать вторая и т. д.
+            </div>
+            <div class="main-block mbm cormorant">
+                Точек может быть несколько. В таком случае увеличение идёт на ту длительность что добавляет предыдущая. Звучит сложно.
+                К примеру, если написана четвертная и две точки - это четвертная + восьмая + шестнадцатая. Половинная и три точки - половинная
+                + четвертная + восьмая + шестнадцатая и т. д. На иллюстрации ниже вы можете видеть, как можно разложить длительности с точкой
+                на более понятную запись.
+            </div>
+            <div class="main-block mbl cormorant" id="e">
+                Итог: длительность — время звучания ноты; все длительности кратны друг другу; точка увеличивает длительность на половину.
+            </div>
+            <figure>
+                <img src="../../Images/Mete/notes/notesles7/3.png" alt="Точка при длительности">
+                <figcaption class="cormorant">Длительности с точками</figcaption>
+            </figure>
+        </section>
+    </div>
+    <div class="chat-bot">
+        <h1 class="head-text pattaya">Что-то непонятно? Спросите у ИИ!</h1>
+        <div class="main-block mbs">
+            <section class="ai-reply cormorant">Здесь будет ответ ИИ</section>
+            <textarea placeholder="Введите свой вопрос ИИ, затем нажмите кнопку ниже" id="question" class="cormorant"></textarea>
+            <button class="cormorant">Спросить ИИ</button>
+        </div>
+    </div>
+    <a class="tst-start cormorant" href="../Tasks/notestasks7.html">Пройти тест к уроку</a>
+    <script src="../../Scripts/lesson.js"></script>
+</body>
+</html>

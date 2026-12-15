@@ -9,53 +9,9 @@ main
     flex-direction: column;
     align-items: center;
     margin: 10px auto;
-    width: 1300px;
-}
-
-.main-text
-{
-    display: flex;
-    flex-direction: column;
-    color: var(--bc);
-}
-
-
-.main-block
-{
-    display: block;
-    padding: 40px;
-    margin: 20px 10px;
-    background-color: var(--mc);
-    box-shadow: 0 0 40px var(--mc);
-    font-size: 1.5em;
-    transition: transform 0.75s ease-out, margin-block 0.75s ease-out, box-shadow 0.75s ease-out, background-color 0.75s ease-out;
-}
-
-.main-block:hover
-{
-    background-color: var(--hc);
-    margin-block: 30px;
-    transform: scale(1.15);
-    box-shadow: 0 0 80px var(--hc);
-}
-
-.mbf
-{
-    border-radius: 20px 20px 0 0;
-}
-
-.mbl
-{
-    border-radius: 0 0 20px 20px;
-}
-
-hr
-{
-    margin-inline: -90px;
-    margin-block: 0.45em;
-    border: none;
-    height: 3.5px;
-    background-color: var(--bc);
+    width: auto;
+    max-width: 1300px;
+    padding-inline: 10px;
 }
 
 .features
@@ -65,12 +21,39 @@ hr
 
 .even::before
 {
+    font-family: "Cormorant", serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: italic;
     content: "♫ ";
     color: var(--bc);
 }
 
 .odd::before
 {
+    font-family: "Cormorant", serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: italic;
     content: "♬";
     color: var(--bc);
+}
+
+.email
+{
+    text-decoration: none;
+    color: rgb(0, 0, 152);
+}
+
+.email:hover
+{
+    color: rgb(255, 187, 61);
+}
+
+@media (max-width: 640px)
+{
+    html
+    {
+        font-size: 1em;
+    }
 }

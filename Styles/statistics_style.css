@@ -1,0 +1,83 @@
+header
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: fit-content;
+    margin: 10px auto;
+    width: 90%;
+}
+
+.main-wrap
+{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 95%;
+}
+
+.stat-card
+{
+    justify-content: flex-start;
+}
+
+.stat-value
+{
+    color: var(--bc);
+    font-size: 2.6em;
+    line-height: 1.1;
+    text-align: center;
+    margin-block: 6px 12px;
+}
+
+.stat-row
+{
+    margin-block: 4px;
+}
+
+.stat-soon
+{
+    margin-top: auto;
+}
+
+/* Планшеты */
+
+@media (max-width: 1100px)
+{
+    header
+    {
+        width: auto;
+        max-width: 100%;
+        padding-inline: 12px;
+    }
+}
+
+/* Телефоны */
+
+@media (max-width: 640px)
+{
+    .stat-value
+    {
+        font-size: 2.2em;
+    }
+}
+
+.stat-clear
+{
+    margin-top: 16px;
+    padding: 10px 20px;
+    font-size: 1.5em;
+    color: var(--bc);
+    background: rgb(203, 23, 23);
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgb(203, 23, 23);
+    transition: background-color 0.35s ease, box-shadow 0.35s ease;
+    cursor: pointer;
+}
+
+.stat-clear:hover
+{
+    background: rgb(152, 20, 20);
+    box-shadow: 0 0 40px rgb(152, 20, 20);
+}

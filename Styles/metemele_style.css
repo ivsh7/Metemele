@@ -1,0 +1,201 @@
+header
+{
+    width: 1300px;
+    max-width: 100%;
+    padding-inline: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px auto;
+}
+
+nav
+{
+    width: 100%;
+    justify-content: center;
+}
+
+main
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-text
+{
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.main-wrap
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: center;
+    width: 95%;
+    gap: 16px;
+}
+
+.les-wrap-head
+{
+    font-size: 2.5em;
+}
+
+.les-wrap
+{
+    display: grid;
+    width: 91.5%;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 16px;
+    gap: 16px;
+    margin: 10px;
+    background-color: var(--mc);
+    border-radius: 20px;
+    box-shadow: 0 0 40px var(--mc);
+}
+
+.les-img
+{
+    border: solid 7px var(--bc);
+    border-radius: 35px;
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 450 / 252;
+    object-fit: cover;
+    height: auto;
+}
+
+.les-card
+{
+    display: flex;
+    flex-direction: column;
+    height: fit-content;
+    padding: 10px;
+    margin: 5px;
+    background-color: var(--hc);
+    border-radius: 20px;
+    box-shadow: 0 0 40px var(--hc);
+    font-size: 150%;
+}
+
+.les-start
+{
+    text-align: center;
+    color: rgb(224, 223, 221);
+    background-color: rgb(16, 154, 16);
+    transition: background-color 0.5s ease-out;
+    width: 100%;
+    border: solid 2px transparent;
+    border-radius: 20px;
+    padding: 2px 10px;
+    text-decoration: none;
+    font-style: normal;
+    font-weight: bolder;
+}
+
+.les-start:hover
+{
+    background-color: rgb(7, 128, 7);
+}
+
+.les-start.les-complete
+{
+    background-color: rgb(110, 125, 110);
+}
+
+.les-start.les-complete:hover
+{
+    background-color: rgb(95, 110, 95);
+}
+
+.les-card.is-soon .les-img
+{
+    opacity: 0.7;
+}
+
+.les-soon
+{
+    display: block;
+    text-align: center;
+    color: var(--bc);
+    background-color: rgba(121, 54, 138, 0.6);
+    border: dashed 2px var(--mc);
+    border-radius: 20px;
+    padding: 2px 10px;
+    font-style: normal;
+    font-weight: bold;
+    cursor: default;
+}
+
+/* Планшеты */
+
+@media (max-width: 1100px)
+{
+    header
+    {
+        width: auto;
+        max-width: 100%;
+        padding-inline: 12px;
+    }
+
+    .les-wrap
+    {
+        grid-template-columns: repeat(2, 1fr);
+        width: 96%;
+        max-width: 96%;
+    }
+
+    .les-card
+    {
+        font-size: 1.2em;
+    }
+
+    .les-wrap-head
+    {
+        text-align: center;
+        padding-inline: 8px;
+    }
+
+    .les-soon
+    {
+        font-size: 1em;
+    }
+}
+
+/* Телефоны */
+
+@media (max-width: 640px)
+{
+    .les-wrap-head
+    {
+        font-size: 1.7em;
+        text-align: center;
+        padding-inline: 8px;
+    }
+
+    .les-wrap
+    {
+        grid-template-columns: 1fr;
+        width: 94%;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .les-card
+    {
+        font-size: 1.1em;
+    }
+
+    .les-img
+    {
+        width: 100%;
+    }
+
+    .les-soon
+    {
+        font-size: 0.95em;
+    }
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-label="Клавиатура фортепиано: си-бемоль и фа-диез">
+  <rect width="720" height="300" fill="#f7f3ea"/>
+  <g stroke="#333" stroke-width="2">
+    <!-- белые клавиши до ре ми фа соль ля си -->
+    <rect x="20"  y="20" width="86" height="180" fill="#fff"/>
+    <rect x="110" y="20" width="86" height="180" fill="#fff"/>
+    <rect x="200" y="20" width="86" height="180" fill="#fff"/>
+    <rect x="290" y="20" width="86" height="180" fill="#fff"/>
+    <rect x="380" y="20" width="86" height="180" fill="#fff"/>
+    <rect x="470" y="20" width="86" height="180" fill="#fff"/>
+    <rect x="560" y="20" width="86" height="180" fill="#fff"/>
+    <!-- чёрные клавиши -->
+    <rect x="81"  y="20" width="54" height="110" fill="#111"/>
+    <rect x="171" y="20" width="54" height="110" fill="#111"/>
+    <rect x="351" y="20" width="54" height="110" fill="#111"/>
+    <rect x="441" y="20" width="54" height="110" fill="#111"/>
+    <rect x="531" y="20" width="54" height="110" fill="#111"/>
+  </g>
+
+  <!-- фа-диез: чёрная клавиша после фа -->
+  <rect x="347" y="16" width="62" height="118" rx="6" fill="none" stroke="#1f4e79" stroke-width="4"/>
+  <!-- си-бемоль: та же клавиша, что ля-диез -->
+  <rect x="527" y="16" width="62" height="118" rx="6" fill="none" stroke="#8b2e2e" stroke-width="4"/>
+
+  <g font-family="Cormorant, serif" font-size="22" text-anchor="middle" fill="#222">
+    <text x="63"  y="185">до</text>
+    <text x="153" y="185">ре</text>
+    <text x="243" y="185">ми</text>
+    <text x="333" y="185">фа</text>
+    <text x="423" y="185">соль</text>
+    <text x="513" y="185">ля</text>
+    <text x="603" y="185">си</text>
+  </g>
+
+  <g stroke="#1f4e79" stroke-width="2" fill="none">
+    <path d="M378,140 L378,225"/>
+  </g>
+  <g stroke="#8b2e2e" stroke-width="2" fill="none">
+    <path d="M558,140 L558,255"/>
+  </g>
+
+  <text x="378" y="250" font-family="Cormorant, serif" font-size="24" text-anchor="middle" fill="#1f4e79">фа-диез</text>
+  <text x="558" y="282" font-family="Cormorant, serif" font-size="24" text-anchor="middle" fill="#8b2e2e">си-бемоль</text>
+</svg>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Pattaya&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../Styles/general.css?v=11"/>
+    <link rel="stylesheet" href="../../Styles/lesson_style.css?v=6"/>
+    <title>Тон и полутон</title>
+</head>
+<body>
+    <a class="back-link" href="../mete.html"><img src="../../Images/back.svg" alt="Вернуться назад"></a>
+    <a href="#" class="up-link"><img src="../../Images/up.svg" alt="Вернуться к началу страницы"></a>
+    <header>
+        <h1 class="head-text pattaya">Тон и полутон</h1>
+        <nav>
+            <a class="nav-link cormorant" href="#a">Чему равно расстояние между двумя соседними нотами?</a>
+            <a class="nav-link cormorant" href="#b">Что это</a>
+            <a class="nav-link cormorant" href="#c">Как считать</a>
+            <a class="nav-link cormorant" href="#d">Итог</a>
+        </nav>
+    </header>
+    <div class="main-les-block">
+        <section class="main-text">
+            <div class="main-block mbf cormorant" id="a">
+                Итак, мы разобрались с тем, что такое ноты, и чему равно расстояние между двумя одинаковыми по названию нотами - октава.
+                Однако чему равно расстояние между двумя соседними нотами, например между до и ре или ми и фа?
+            </div>
+            <div class="main-block mbm cormorant" id="b">
+                Расстояние между двумя соседними нотами (и в принципе между двумя нотами) измеряется в полутонах и тонах. Как понятно из
+                названия, тон равен двум полутонам, то есть если расстояние между двумя нотами равно тону, то, по совместительству, оно равно
+                двум полутонам. Между двумя соседними основными тонами расстояние равно либо тону, либо полутону.
+            </div>
+            <div class="main-block mbm cormorant" id="c">
+                Но как понять, сколько тонов и полутонов между нотами? Для этого надо сначала найти нижнюю ноту и идти по клавишам ко второй
+                ноте, при этом считая клавиши. Идём мы и по чёрным клавишам тоже! Когда мы дойдём, до второй ноты, то количество клавиш, что мы
+                насчитали, будет равно количеству полутонов между этими двумя нотами, из чего можно легко получить количество тонов.
+            </div>
+            <div class="main-block mbl cormorant">
+                Посмотрите на иллюстрацию ниже. На ней мы находим расстояние от до до ре и от ми до фа на клавиатуре фортепиано. Оно равно тону и
+                полутону соответственно. Расстояние между большинством основных нот равно тону, кроме ми-фа и до-си - расстояние между ними равно
+                полутону (так как между ними нет чёрной клавиши).
+            </div>
+            <figure>
+                <img src="../../Images/Mete/notesles5keyboard.svg" alt="Клавиатура фортепиано: тон и полутон">
+                <figcaption class="cormorant">Клавиатура фортепиано: тон (до–ре) и полутон (ми–фа)</figcaption>
+            </figure>
+            <div class="main-block mbs cormorant" id="d">
+                Итак, полутон — минимальное расстояние между звуками, тон — два полутона. Без них нельзя построить ни одну гамму. Чтобы найти количество
+                тонов и полутонов между двумя нотами, нужно посчитать количество чёрных и белых клавиш между ними.
+            </div>
+            <figure>
+                <img src="../../Images/Mete/notes/notesles5/2.jpg" alt="Малая секунда (полутон) от ноты до">
+                <figcaption class="cormorant">Малая секунда (полутон) от ноты до</figcaption>
+            </figure>
+            <figure>
+                <img src="../../Images/Mete/notes/notesles5/3.jpg" alt="Большая секунда от ноты до">
+                <figcaption class="cormorant">Большая секунда от ноты до</figcaption>
+            </figure>
+        </section>
+    </div>
+    <div class="chat-bot">
+        <h1 class="head-text pattaya">Что-то непонятно? Спросите у ИИ!</h1>
+        <div class="main-block mbs">
+            <section class="ai-reply cormorant">Здесь будет ответ ИИ</section>
+            <textarea placeholder="Введите свой вопрос ИИ, затем нажмите кнопку ниже" id="question" class="cormorant"></textarea>
+            <button class="cormorant">Спросить ИИ</button>
+        </div>
+    </div>
+    <a class="tst-start cormorant" href="../Tasks/notestasks5.html">Пройти тест к уроку</a>
+    <script src="../../Scripts/lesson.js"></script>
+</body>
+</html>

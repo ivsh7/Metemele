@@ -1,0 +1,323 @@
+header
+{
+    width: 1300px;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 10px auto;
+}
+
+nav
+{
+    width: 100%;
+    max-width: 100%;
+}
+
+.main-les-block
+{
+    display: flex;
+    flex-direction: column;
+    width: 1300px;
+    max-width: 100%;
+    align-items: center;
+    margin: 5px auto;
+    font-size: 115%;
+}
+
+.main-text
+{
+    align-items: center;
+}
+
+figure
+{
+    width: 800px;
+    border: solid 5px var(--mc);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 0.8em;
+    margin: 20px 10px;
+    align-items: center;
+    background-color: var(--mc);
+    box-shadow: 0 0 40px var(--mc);
+    font-size: 1.5em;
+    transition: transform 0.75s ease-out, margin-block 0.75s ease-out, box-shadow 0.75s ease-out, background-color 0.75s ease-out, border 0.75s ease-out;
+}
+
+figure:hover
+{
+    background-color: var(--hc);
+    margin-block: 10%;
+    transform: scale(1.15);
+    box-shadow: 0 0 80px var(--hc);
+    border: solid 5px var(--hc);
+}
+
+figure img
+{
+    width: 800px;
+    border-radius: 20px;
+}
+
+figcaption
+{
+    color: var(--bc);
+}
+
+.chat-bot h1
+{
+    font-size: 5em;
+}
+
+.chat-bot
+{
+    display: flex;
+    flex-direction: column;
+    width: 1600px;
+    max-width: 100%;
+    align-items: center;
+    margin: 5px auto;
+}
+
+.chat-bot .main-block
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    gap: 10px;
+}
+
+.ai-reply
+{
+    display: block;
+    background-color: var(--hc);
+    color: var(--bc);
+    box-shadow: 0 0 20px var(--hc);
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 1.5em;
+}
+
+.chat-bot button
+{
+    border-radius: 20px;
+    padding: 10px;
+    border: none;
+    background-color: var(--hc);
+    font-size: 2em;
+    box-shadow: 0 0 20px var(--hc);
+    transition: transform 0.45s ease-out, margin-top 0.45s ease-out;
+}
+
+.chat-bot button:hover
+{
+    transform: scale(1.15);
+    margin-top: 10px;
+}
+
+.chat-bot textarea
+{
+    border: none;
+    border-radius: 10px;
+    padding: 5px;
+    background-color: var(--hc);
+    color: var(--bc);
+    box-shadow: 0 0 20px var(--hc);
+    font-size: 2em;
+    transition: transform 0.45s ease-out, margin 0.45s ease-out;
+}
+
+.chat-bot textarea:hover
+{
+    transform: scale(1.15);
+    margin: 10px 40px 10px 40px;
+}
+
+.chat-bot textarea::placeholder
+{
+    color: black;
+}
+
+.chat-bot .main-block:hover
+{
+    background-color: var(--mc);
+}
+
+.tst-start
+{
+    display: block;
+    width: fit-content;
+    max-width: calc(100% - 32px);
+    text-align: center;
+    text-decoration: none;
+    margin: 24px auto 32px;
+    border: none;
+    border-radius: 20px;
+    padding: clamp(14px, 1.2vw, 20px) clamp(30px, 3.5vw, 52px);
+    font-size: clamp(1.2rem, 0.9rem + 0.8vw, 1.6rem);
+    line-height: 1.2;
+    color: var(--bc);
+    background-color: rgb(16, 154, 16);
+    box-shadow: 0 0 20px rgb(16, 154, 16);
+    cursor: pointer;
+    transition: background-color 0.25s ease-out, box-shadow 0.25s ease-out;
+}
+
+.tst-start:hover,
+.tst-start:focus-visible
+{
+    background-color: rgb(7, 128, 7);
+    box-shadow: 0 0 30px rgb(7, 128, 7);
+}
+
+/* Планшеты */
+
+@media (max-width: 1100px)
+{
+    header,
+    .main-les-block,
+    .chat-bot
+    {
+        width: auto;
+        max-width: 100%;
+    }
+
+    nav
+    {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    figure
+    {
+        width: 90vw;
+        max-width: 800px;
+    }
+
+    figure:hover
+    {
+        transform: scale(1.05);
+        box-shadow: 0 0 40px var(--hc);
+    }
+
+    figure img
+    {
+        width: 100%;
+        height: auto;
+    }
+
+    .chat-bot h1
+    {
+        font-size: clamp(2em, 5vw, 3em);
+        text-align: center;
+        padding-inline: 10px;
+    }
+
+    .chat-bot .main-block
+    {
+        width: 100%;
+        max-width: 720px;
+    }
+
+    .chat-bot button,
+    .chat-bot textarea
+    {
+        width: 100%;
+        max-width: 100%;
+        font-size: 1.5em;
+    }
+
+    .chat-bot textarea:hover
+    {
+        margin: 0;
+    }
+
+    .ai-reply
+    {
+        width: 100%;
+        font-size: 1.3em;
+        max-height: 50vh;
+        overflow-y: auto;
+        overflow-wrap: anywhere;
+    }
+}
+
+/* Телефоны */
+
+@media (max-width: 640px)
+{
+    header,
+    .main-les-block,
+    .chat-bot
+    {
+        padding-inline: 4px;
+    }
+
+    .main-les-block
+    {
+        font-size: 100%;
+    }
+
+    figure
+    {
+        width: calc(100vw - 24px);
+        border-width: 3px;
+        font-size: 1.1em;
+    }
+
+    figcaption
+    {
+        text-align: center;
+        padding-inline: 6px;
+    }
+
+    .chat-bot h1
+    {
+        font-size: 1.8em;
+        max-width: 100%;
+    }
+
+    .chat-bot .main-block
+    {
+        width: 100%;
+        max-width: 100%;
+        padding: 14px;
+        gap: 8px;
+    }
+
+    .chat-bot button,
+    .chat-bot textarea
+    {
+        width: 100%;
+        max-width: 100%;
+        font-size: 1em;
+    }
+
+    .chat-bot button:hover
+    {
+        transform: none;
+        margin-top: 0;
+    }
+
+    .ai-reply
+    {
+        width: 100%;
+        max-height: 45vh;
+        overflow-y: auto;
+        overflow-wrap: anywhere;
+    }
+
+    .tst-start
+    {
+        width: calc(100% - 24px);
+        max-width: 360px;
+        margin: 20px auto 28px;
+        padding: 16px 24px;
+        font-size: 1.15rem;
+    }
+}
