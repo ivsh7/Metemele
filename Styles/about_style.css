@@ -39,6 +39,17 @@ main
     color: var(--bc);
 }
 
+.email
+{
+    text-decoration: none;
+    color: rgb(0, 0, 152);
+}
+
+.email:hover
+{
+    color: rgb(255, 187, 61);
+}
+
 @media (max-width: 640px)
 {
     html
