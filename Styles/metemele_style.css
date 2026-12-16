@@ -104,8 +104,11 @@ main
     font-size: 1.25em;
     line-height: 1.2;
     color: var(--sc);
+<<<<<<< HEAD
     overflow-wrap: anywhere;
     word-break: break-word;
+=======
+>>>>>>> 5e27169d80eb0e625f7c7b6ec759feec22500895
 }
 
 .les-desc
@@ -114,8 +117,11 @@ main
     color: rgba(244, 234, 216, 0.88);
     font-size: 1em;
     line-height: 1.4;
+<<<<<<< HEAD
     overflow-wrap: anywhere;
     word-break: break-word;
+=======
+>>>>>>> 5e27169d80eb0e625f7c7b6ec759feec22500895
 }
 
 .les-start

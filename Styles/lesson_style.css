@@ -53,7 +53,10 @@ figure
     line-height: 1.35;
     overflow: hidden;
     box-shadow: var(--shadow);
+<<<<<<< HEAD
     overflow-wrap: anywhere;
+=======
+>>>>>>> 5e27169d80eb0e625f7c7b6ec759feec22500895
     transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
@@ -80,8 +83,12 @@ figcaption
     padding: 4px 14px 12px;
     color: inherit;
     text-align: center;
+<<<<<<< HEAD
     overflow-wrap: anywhere;
     word-break: break-word;
+=======
+    overflow-wrap: break-word;
+>>>>>>> 5e27169d80eb0e625f7c7b6ec759feec22500895
 }
 
 .chat-bot

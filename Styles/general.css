@@ -52,8 +52,11 @@ body
 {
     min-height: 100vh;
     color: var(--sc);
+<<<<<<< HEAD
     overflow-wrap: break-word;
     word-break: break-word;
+=======
+>>>>>>> 5e27169d80eb0e625f7c7b6ec759feec22500895
     font-family: "Cormorant", Georgia, "Times New Roman", serif;
     font-size: 18px;
     line-height: 1.5;
@@ -147,9 +150,13 @@ nav
     color: var(--mc);
     text-align: center;
     text-shadow: 0 2px 18px rgba(165, 103, 186, 0.35);
+<<<<<<< HEAD
     overflow-wrap: anywhere;
     word-break: break-word;
     hyphens: auto;
+=======
+    overflow-wrap: break-word;
+>>>>>>> 5e27169d80eb0e625f7c7b6ec759feec22500895
     transition: color 0.25s ease;
 }
 
@@ -183,8 +190,12 @@ nav
     box-shadow: var(--shadow);
     font-size: 1.05em;
     line-height: 1.55;
+<<<<<<< HEAD
     overflow-wrap: anywhere;
     word-break: break-word;
+=======
+    overflow-wrap: break-word;
+>>>>>>> 5e27169d80eb0e625f7c7b6ec759feec22500895
     transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
 }
 
@@ -218,7 +229,12 @@ nav
 /* Группа блоков подряд выглядит как одна карточка */
 .main-block.mbf
 {
+<<<<<<< HEAD
     margin: 18px 10px 0;
+=======
+    margin-top: 18px;
+    margin-bottom: 0;
+>>>>>>> 5e27169d80eb0e625f7c7b6ec759feec22500895
 }
 
 .main-block.mbm
@@ -228,7 +244,12 @@ nav
 
 .main-block.mbl
 {
+<<<<<<< HEAD
     margin: 0 10px 18px;
+=======
+    margin-top: 0;
+    margin-bottom: 18px;
+>>>>>>> 5e27169d80eb0e625f7c7b6ec759feec22500895
 }
 
 .main-block.mbs
@@ -251,7 +272,10 @@ nav
     text-align: center;
     text-decoration: none;
     overflow-wrap: anywhere;
+<<<<<<< HEAD
     word-break: break-word;
+=======
+>>>>>>> 5e27169d80eb0e625f7c7b6ec759feec22500895
     box-shadow: var(--shadow);
     transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
 }
@@ -321,17 +345,32 @@ figure
 
     .main-block.mbf
     {
+<<<<<<< HEAD
         margin: 18px 10px 0;
+=======
+        margin-top: 18px;
+        margin-bottom: 0;
+>>>>>>> 5e27169d80eb0e625f7c7b6ec759feec22500895
     }
 
     .main-block.mbm
     {
+<<<<<<< HEAD
         margin: 0 10px;
+=======
+        margin-top: 0;
+        margin-bottom: 0;
+>>>>>>> 5e27169d80eb0e625f7c7b6ec759feec22500895
     }
 
     .main-block.mbl
     {
+<<<<<<< HEAD
         margin: 0 10px 18px;
+=======
+        margin-top: 0;
+        margin-bottom: 18px;
+>>>>>>> 5e27169d80eb0e625f7c7b6ec759feec22500895
     }
 
     .main-block.mbs

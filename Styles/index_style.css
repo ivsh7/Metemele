@@ -34,8 +34,13 @@ header nav
 
 header .nav-link
 {
+<<<<<<< HEAD
     min-width: min(220px, 100%);
     max-width: min(340px, 100%);
+=======
+    min-width: 220px;
+    max-width: 340px;
+>>>>>>> 5e27169d80eb0e625f7c7b6ec759feec22500895
     padding: 12px 18px;
     font-size: clamp(16px, 1.2vw + 10px, 22px);
 }
