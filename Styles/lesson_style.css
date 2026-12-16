@@ -84,9 +84,6 @@ figcaption
 
     overflow-wrap: anywhere;
     word-break: break-word;
-=======
-    overflow-wrap: break-word;
->>>>>>> 5e27169d80eb0e625f7c7b6ec759feec22500895
 }
 
 .chat-bot
