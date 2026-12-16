@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ivsh7.github.io/Metemele/sitemap.xml
